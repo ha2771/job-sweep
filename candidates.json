@@ -1,0 +1,2858 @@
+{
+ "generated_at": "2026-12-05T20:44:09+00:00",
+ "generated_at_et": "2026-12-05 03:44 PM ET",
+ "window_hours": 72,
+ "bootstrap_run": false,
+ "verdict_counts": {
+  "looks_ok": 13,
+  "no_text": 26,
+  "likely_drop": 35,
+  "stretch": 1,
+  "check": 1
+ },
+ "sources": {
+  "simplify": {
+   "boards_checked": 1,
+   "boards_ok": 1,
+   "boards_failed": 0,
+   "postings_scanned": 3107,
+   "fresh_in_window": 130,
+   "skipped_by_title": 99,
+   "skipped_non_us": 0,
+   "relevant": 31,
+   "errors": [],
+   "errors_truncated": 0
+  },
+  "greenhouse": {
+   "boards_checked": 219,
+   "boards_ok": 218,
+   "boards_failed": 1,
+   "postings_scanned": 29209,
+   "fresh_in_window": 1039,
+   "skipped_by_title": 1024,
+   "skipped_non_us": 4,
+   "relevant": 11,
+   "errors": [
+    "xai: HTTP 404 Not Found"
+   ],
+   "errors_truncated": 0
+  },
+  "ashby": {
+   "boards_checked": 211,
+   "boards_ok": 208,
+   "boards_failed": 3,
+   "postings_scanned": 10159,
+   "fresh_in_window": 366,
+   "skipped_by_title": 345,
+   "skipped_non_us": 3,
+   "relevant": 18,
+   "errors": [
+    "browserbase: HTTP 404 Not Found",
+    "cursor: HTTP 404 Not Found",
+    "whatnot: HTTP 404 Not Found"
+   ],
+   "errors_truncated": 0
+  },
+  "lever": {
+   "boards_checked": 63,
+   "boards_ok": 62,
+   "boards_failed": 1,
+   "postings_scanned": 4483,
+   "fresh_in_window": 114,
+   "skipped_by_title": 111,
+   "skipped_non_us": 2,
+   "relevant": 1,
+   "errors": [
+    "anyscale: HTTP 404 Not Found"
+   ],
+   "errors_truncated": 0
+  },
+  "workday": {
+   "boards_checked": 302,
+   "boards_ok": 72,
+   "boards_failed": 233,
+   "postings_scanned": 2522,
+   "fresh_in_window": 1248,
+   "skipped_by_title": 1227,
+   "skipped_non_us": 9,
+   "relevant": 12,
+   "errors": [
+    "Fidelity Investments (fmr.wd1.myworkdayjobs.com/targeted): HTTP 429 Too Many Requests",
+    "PJT Partners (pjtpartners.wd1.myworkdayjobs.com/Careers): HTTP 429 Too Many Requests",
+    "Intel (intel.wd1.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "LPL Financial Holdings (lplfinancial.wd1.myworkdayjobs.com/university): HTTP 429 Too Many Requests",
+    "KeyBank (keybank.wd5.myworkdayjobs.com/External_Career_Site): HTTP 429 Too Many Requests",
+    "Micron Technology (micron.wd1.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "Vanguard (vanguard.wd5.myworkdayjobs.com/vanguard_external): HTTP 429 Too Many Requests",
+    "Auto-Owners Insurance (aoins.wd5.myworkdayjobs.com/AutoOwners): HTTP 429 Too Many Requests",
+    "Adobe (adobe.wd5.myworkdayjobs.com/external_experienced): HTTP 429 Too Many Requests",
+    "CACI (caci.wd1.myworkdayjobs.com/external): HTTP 429 Too Many Requests",
+    "Philips (philips.wd3.myworkdayjobs.com/jobs-and-careers): HTTP 429 Too Many Requests",
+    "Samsung (sec.wd3.myworkdayjobs.com/Samsung_Careers): HTTP 429 Too Many Requests",
+    "Pennsylvania State University (psu.wd1.myworkdayjobs.com/PSU_Staff): HTTP 429 Too Many Requests",
+    "Stanley Black & Decker (sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site): HTTP 429 Too Many Requests",
+    "Analog Devices (analogdevices.wd1.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "Viavi Solutions (viavisolutions.wd1.myworkdayjobs.com/careers): HTTP 429 Too Many Requests",
+    "Broadcom (broadcom.wd1.myworkdayjobs.com/external_career): HTTP 429 Too Many Requests",
+    "Hewlett Packard Enterprise (hpe.wd5.myworkdayjobs.com/acjobsite): HTTP 429 Too Many Requests",
+    "Motorola (motorolasolutions.wd5.myworkdayjobs.com/Careers): HTTP 429 Too Many Requests",
+    "RELX (relx.wd3.myworkdayjobs.com/relx): HTTP 429 Too Many Requests",
+    "Leidos (leidos.wd5.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "Dimensional Fund Advisors (dimensional.wd5.myworkdayjobs.com/dfa_careers): HTTP 429 Too Many Requests",
+    "Cisco (cisco.wd5.myworkdayjobs.com/cisco_careers): HTTP 429 Too Many Requests",
+    "Gentex (gentex.wd5.myworkdayjobs.com/Gentex): HTTP 429 Too Many Requests",
+    "Hewlett Packard (hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite): HTTP 429 Too Many Requests"
+   ],
+   "errors_truncated": 208
+  },
+  "eightfold": {
+   "boards_checked": 2,
+   "boards_ok": 2,
+   "boards_failed": 0,
+   "postings_scanned": 87,
+   "fresh_in_window": 43,
+   "skipped_by_title": 42,
+   "skipped_non_us": 0,
+   "relevant": 1,
+   "errors": [],
+   "errors_truncated": 0
+  },
+  "amazon": {
+   "boards_checked": 7,
+   "boards_ok": 7,
+   "boards_failed": 0,
+   "postings_scanned": 251,
+   "fresh_in_window": 59,
+   "skipped_by_title": 43,
+   "skipped_non_us": 3,
+   "relevant": 13,
+   "errors": [],
+   "errors_truncated": 0
+  }
+ },
+ "jobs": [
+  {
+   "key": "amazon:amazon:10620661",
+   "dedupe_key": "amazon com services|applied scientist internal audit",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Applied Scientist, Internal Audit",
+   "locations": [
+    "Seattle, Washington, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10620661/applied-scientist-internal-audit",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "Basic qualifications: - Master's degree in computer science, mathematics, statistics, machine learning or equivalent quantitative field - Experience programming in Java, C++, Python or related language - Experience with SQL and an RDBMS (e.g., Oracle) or Data Warehouse - Experience building applications with large language models (e.g., prompt engineering, retrieval-augmented generation, or agentic/tool-using workflows). Preferred qualifications: - Experience implementing algorithms using both toolkits and self-developed code - PhD in Engineering, Computer Science, Machine Learning, Operations Research, Statistics, or related fields - Experience in solving business problems through machine learning, data mining and statistical algorithms - Experience researching about machine learning, deep learning, NLP, computer vision, data science - Experience implementing a cloud-based technology solution, or experience architecting/operating solutions built on AWS - Experience designing and running evaluation frameworks for generative AI (e.g., LLM-as-judge, human-alignment measurement, benchmarking output quality). - A track record of applied-research output: publications, conference talks, or patents. Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workpla…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:skydio:50f20574-661f-44d6-8b5f-8b442dd23b38",
+   "dedupe_key": "skydio|autonomy engineer planning and controls",
+   "source": "ashby",
+   "board": "skydio",
+   "company": "Skydio",
+   "title": "Autonomy Engineer - Planning and Controls",
+   "locations": [
+    "San Mateo, California, United States",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/skydio/50f20574-661f-44d6-8b5f-8b442dd23b38",
+   "posted": "16h ago",
+   "posted_at": "2026-12-05T04:46:03+00:00",
+   "posted_date": null,
+   "age_hours": 16.0,
+   "within_24h": true,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "ion planning - Develop, tune, and evaluate low level controllers - Work with the UX team to explore and define planning/UI boundaries for new interaction paradigms What makes you a good fit: - Experience writing software that controls real hardware, e.g. grasping / manipulation of a robotic arm, self-driving cars, any kind of mobile robot - Configuration and free space representations - Modern and classical control design methods - Dynamic programming - Non-linear optimization - Solid software engineering foundation and a commitment to writing clean, well architected code - High proficiency in C++ Compensation Range: The annual base salary range for this position is $179,000 - 318,500*. Compensation will vary based on factors, including skill level, proficiencies, transferable knowledge, and experience. In addition to base salary, Skydio full-time employees are eligible to enroll in our benefit plans and take advantage of a variety of incentives and stipends. *For some positions the pay may be dependent upon the individual's regional location. #LI-PG1 At Skydio we believe that diversity drives innovation. We have created a multidisciplinary environment that embraces the power of diverse perspectives to create elegant solutions for complex problems. We are committed to growing our network of people, programs, and resources to nurture an inclusive culture. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orient…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:apptronik:6281228004",
+   "dedupe_key": "apptronik|robot learning engineer dexterous manipulation",
+   "source": "greenhouse",
+   "board": "apptronik",
+   "company": "Apptronik",
+   "title": "Robot Learning Engineer - Dexterous Manipulation",
+   "locations": [
+    "Austin, TX"
+   ],
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6281228004?gh_jid=6281228004",
+   "posted": "23h ago",
+   "posted_at": "2026-12-04T21:44:41+00:00",
+   "posted_date": null,
+   "age_hours": 23.0,
+   "within_24h": true,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "ineers, feeding back on hand performance and sensor/actuator requirements. Uphold code quality through rigorous testing, documentation, and peer review. SKILLS AND REQUIREMENTS Dexterous manipulation experience: multi-fingered grasping, in-hand manipulation, and high-DOF hand control. Reinforcement learning for robotic control—reward design, training, and debugging—ideally applied to dexterous manipulation (imitation learning and diffusion policies a plus). Strong Python and working C++ for real-time robotic software. Hands-on experience training and validating policies in a physics simulator (IsaacSim, MuJoCo, or Drake). Robotics fundamentals: kinematics, dynamics, and Jacobian-based control. A track record of getting algorithms working on physical hardware, not simulation alone. Nice to have: teleoperation (VR/haptic) and retargeting, tactile-sensing integration, computer vision (6D pose / point clouds), and end-effector bring-up & calibration. EDUCATION and/or EXPERIENCE BS/MS/PhD in Robotics, Computer Science, Electrical Engineering, or a related field. 3+ years of relevant experience in robotic manipulation or complex motion control (recent PhD graduates considered). Evidence of taking complex algorithms from research / simulation to successful deployment on physical hardware. PHYSICAL REQUIREMENTS Prolonged periods of sitting at a desk and working on a computer Must be able to lift 15 pounds at times Vision to read printed materials and a computer screen Hearing and sp…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:openai:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+   "dedupe_key": "openai|data scientist experimentation partnerships",
+   "source": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "title": "Data Scientist, Experimentation Partnerships",
+   "locations": [
+    "San Francisco",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+   "posted": "22h ago",
+   "posted_at": "2026-12-04T22:39:17+00:00",
+   "posted_date": null,
+   "age_hours": 22.1,
+   "within_24h": true,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "ideal candidate combines deep statistical expertise with strong systems intuition and hands-on experience building or operating experimentation platforms at scale. In this role, you will: - Independently identify unmet needs among existing partners. Help Statsig prioritize them by weighing the decision at stake, the effort involved, and who else would benefit. - Find smaller teams and new product areas where an experiment could inform a decision. Help them adopt Statsig by starting with a question on their roadmap. - Work alongside engineers to define metrics, verify exposure logging, and investigate unexpected results. Help partners distinguish a product effect from bias or a data quality issue. - Lead investigations into complex experimentation anomalies and measurement failures. - Turn recurring needs into better methods, platform features, or scalable Python pipelines., considering a solution you build for one team could be useful to the next. - Establish best practices for experimentation governance, interpretation, and statistical correctness You might thrive in this role if you have: - Deep knowledge of statistics, causal inference, and online experimentation, with experience building or operating an experimentation platform at scale. - A record of earning a team’s trust, framing an ambiguous product question, and explaining a recommendation and its tradeoffs to technical and nontechnical partners. - Strong Python and systems skills, including experience designing ana…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:1a6786b0-124e-4cef-8339-bfc1223a65e7",
+   "dedupe_key": "johns hopkins applied physics laboratory|ai engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "AI Engineer",
+   "locations": [
+    "Laurel, MD"
+   ],
+   "url": "https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us",
+   "posted": "22h ago",
+   "posted_at": "2026-12-04T22:47:00+00:00",
+   "posted_date": null,
+   "age_hours": 22.0,
+   "within_24h": true,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:kla:2643207",
+   "dedupe_key": "kla|forward deployed engineer ai products communications",
+   "source": "workday",
+   "board": "kla",
+   "company": "KLA",
+   "title": "Forward Deployed Engineer - AI Products & Communications",
+   "locations": [
+    "Ann Arbor, MI"
+   ],
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Yesterday'",
+   "first_seen": "2026-12-01T07:06:14+00:00",
+   "new_this_run": false,
+   "track": "Signal/wireless/audio",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "could not fetch full text (HTTP 429 Too Many Requests)"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:invesco:R-15938",
+   "dedupe_key": "invesco|early career analyst real estate data science",
+   "source": "workday",
+   "board": "invesco",
+   "company": "Invesco",
+   "title": "Early Career Analyst - Real Estate (Data Science)",
+   "locations": [
+    "Dallas, Texas",
+    "Dallas, TX"
+   ],
+   "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Yesterday'",
+   "first_seen": "2026-12-05T20:44:09+00:00",
+   "new_this_run": true,
+   "track": "Data science",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "could not fetch full text (HTTP 429 Too Many Requests)"
+   ],
+   "also_posted_as": [
+    {
+     "source": "simplify",
+     "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2",
+     "locations": [
+      "Dallas, TX"
+     ]
+    },
+    {
+     "source": "simplify",
+     "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1",
+     "locations": [
+      "Dallas, TX"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ashby:abaka.ai:77036e34-8a1f-4124-bbc2-03ee9a7504df",
+   "dedupe_key": "abaka ai|researcher multimodal",
+   "source": "ashby",
+   "board": "abaka.ai",
+   "company": "Abaka AI",
+   "title": "Researcher, Multimodal",
+   "locations": [
+    "Mountain View HQ",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df",
+   "posted": "17h ago",
+   "posted_at": "2026-12-05T03:32:34+00:00",
+   "posted_date": null,
+   "age_hours": 17.2,
+   "within_24h": true,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "GenAI/LLM",
+   "verdict": "likely_drop",
+   "reasons": [
+    "PhD required"
+   ],
+   "min_years": 2,
+   "sponsorship_positive": false,
+   "evidence": {
+    "PhD required": "- Ph.D. in computer science, AI, machine learning, or a related field (new graduates welcome), or 2+ years of applied research or ML engineering experience.",
+    "years": "- Ph.D. in computer science, AI, machine learning, or a related field (new graduates welcome), or 2+ years of applied research or ML engineering experience."
+   },
+   "quals_excerpt": "MINIMUM QUALIFICATIONS - Ph.D. in computer science, AI, machine learning, or a related field (new graduates welcome), or 2+ years of applied research or ML engineering experience. - Hands-on experience evaluating image or video generative models or vision-language models, or designing benchmarks or evaluation datasets (internships, thesis work, and open-source projects count). - Strong computer vision foundations, with experience in at least one of: image/video generation or editing, video understanding, segmentation/tracking, 3D/depth, or visual representation learning. - Proficiency in Python and PyTorch, with experience running model inference and evaluation at scale. - Strong analytical and statistical skills: you can tell a real model gap from noise and explain why a benchmark measures what it claims. - Clear written communication, including writing precise task specifications, rubrics, and research findings. - Curious, self-driven, and comfortable in a fast-paced startup, with strong ownership and urgency. PREFERRED QUALIFICATIONS - Publications or open-source contributions in multimodal evaluation, generative vision, or video (for example CVPR, ICCV, ECCV, NeurIPS Datasets and Benchmarks, ICLR, SIGGRAPH). - Experience designing human evaluation studies or preference benchmarks for generative models. - Experience with video-specific challenges: temporal consistency, long-video generation, motion control, camera control, or audio-video synchronization. - Experience with…",
+   "notes": [
+    "also listed on Simplify"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:abaka.ai:c14c69bb-f460-48fe-aeae-e30795059ec1",
+   "dedupe_key": "abaka ai|researcher coding and agents",
+   "source": "ashby",
+   "board": "abaka.ai",
+   "company": "Abaka AI",
+   "title": "Researcher, Coding and Agents",
+   "locations": [
+    "Mountain View HQ",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1",
+   "posted": "19h ago",
+   "posted_at": "2026-12-05T01:30:38+00:00",
+   "posted_date": null,
+   "age_hours": 19.2,
+   "within_24h": true,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "GenAI/LLM",
+   "verdict": "likely_drop",
+   "reasons": [
+    "PhD required"
+   ],
+   "min_years": 2,
+   "sponsorship_positive": false,
+   "evidence": {
+    "PhD required": "- Ph.D. in computer science, AI, machine learning, or a related field (new graduates welcome), or 2+ years of applied research or ML engineering experience.",
+    "years": "- Ph.D. in computer science, AI, machine learning, or a related field (new graduates welcome), or 2+ years of applied research or ML engineering experience."
+   },
+   "quals_excerpt": "MINIMUM QUALIFICATIONS - Ph.D. in computer science, AI, machine learning, or a related field (new graduates welcome), or 2+ years of applied research or ML engineering experience. - Hands-on experience evaluating LLMs or agents on code or agentic tasks, or designing benchmarks or evaluation datasets (internships, thesis work, and open-source projects count). - Strong software engineering fundamentals, including debugging complex codebases and working with sandboxed or containerized execution. - Proficiency in Python, with experience running model inference and evaluation at scale (for example PyTorch, vLLM, or API-based evaluation). - Strong analytical and statistical skills: you can tell a real model gap from noise and explain why a benchmark measures what it claims. - Clear written communication, including writing precise task specifications and research findings. - Curious, self-driven, and comfortable in a fast-paced startup, with strong ownership and urgency. PREFERRED QUALIFICATIONS - Publications or open-source contributions in code or agent evaluation (for example NeurIPS Datasets and Benchmarks, ICLR, ACL, COLM) or widely used evaluation frameworks. - Experience building benchmarks or RL environments for code, terminal, browser, or computer-use agents. - Experience with long-horizon, multi-turn tool use, or agent planning and memory. - Experience with LLM-as-judge methods, including calibrating judges against human labels. - Experience with Docker, Kubernetes, Ray, …",
+   "notes": [
+    "also listed on Simplify"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:capitalone:R1007022",
+   "dedupe_key": "capital one|ai engineer 5 fm hosting llm inference",
+   "source": "workday",
+   "board": "capitalone",
+   "company": "Capital One",
+   "title": "AI Engineer 5 (FM Hosting, LLM inference)",
+   "locations": [
+    "New York, NY",
+    "San Francisco,  CA",
+    "McLean, VA",
+    "Cambridge, MA",
+    "San Jose, CA",
+    "United States of America"
+   ],
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-inference-_R1007022-1",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Yesterday'",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "GenAI/LLM",
+   "verdict": "likely_drop",
+   "reasons": [
+    "6+ years"
+   ],
+   "min_years": 6,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "Bachelor's degree in Computer Science, AI, Electrical Engineering, Computer Engineering, or related fields plus at least 6 years of experience developing AI and ML algorithms or technologies, or a Master's degree in Computer Science, AI, Electrical Engineering, Computer Engineering, or related fiel…"
+   },
+   "quals_excerpt": "Ideal Candidate: You love to build systems, take pride in the quality of your work, and also share our passion to do the right thing. You want to work on problems that will help change banking for good Passion for staying abreast of the latest research, and an ability to intuitively understand scientific publications and judiciously apply novel techniques in production You adapt quickly and thrive on bringing clarity to big, undefined problems. You love asking questions and digging deep to uncover the root of problems and can articulate your findings concisely with clarity. You have the courage to share new ideas even when they are unproven You are deeply Technical. You possess a strong foundation in engineering and mathematics, and your expertise in hardware, software, and AI enables you to see and exploit optimization opportunities that others miss You are a resilient trailblazer who can forge new paths to achieve business goals when the route is unknown Basic Qualifications: Bachelor's degree in Computer Science, AI, Electrical Engineering, Computer Engineering, or related fields plus at least 6 years of experience developing AI and ML algorithms or technologies, or a Master's degree in Computer Science, AI, Electrical Engineering, Computer Engineering, or related fields plus at least 4 years of experience developing AI and ML algorithms or technologies At least 6 years of experience programming with Python, Go, Scala, CUDA, or Java Preferred Qualifications: Experience le…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:capitalone:R1006964",
+   "dedupe_key": "capital one|full stack engineer 4 full stack engineer 4 angular react ai tools",
+   "source": "workday",
+   "board": "capitalone",
+   "company": "Capital One",
+   "title": "Full Stack Engineer 4 (Full Stack Engineer 4 (Angular, React, AI tools)",
+   "locations": [
+    "Richmond, VA",
+    "United States of America"
+   ],
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Yesterday'",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "no sponsorship",
+    "4+ years"
+   ],
+   "min_years": 4,
+   "sponsorship_positive": false,
+   "evidence": {
+    "no sponsorship": "At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e.g. H1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN, E-3, and O-1, or any other forms of work authorization that require immigration support from an emp…",
+    "years": "At least 4 years of experience in software engineering (Internship experience does not apply)"
+   },
+   "quals_excerpt": "Basic Qualifications: Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering) At least 4 years of experience in software engineering (Internship experience does not apply) At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies Preferred Qualifications: Master’s Degree in Computer Science or a related field 7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala 3+ years of experience with database and database management systems 3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies 4+ years of experience contributing to open source frameworks 3+ years of experience with front-end JavaScript or TypeScript frameworks 4+ years of experience creating synchronous and asynchronous APIs 3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks 3+ years of experience using Git-based version-control systems (e.g., Git, GitHub, Bitbucket) 3+ years of experience troubleshooting technical issues within cloud environments Experience leveraging modern AI-based coding tools and IDE copilots 1+ year of experience mentoring engineers and driving professional development within technical teams 1+ year of experience leveraging observability…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10621352",
+   "dedupe_key": "amazon kuiper manufacturing enterprises|applied scientist automated vehicle testing",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon Kuiper Manufacturing Enterprises LLC",
+   "title": "Applied Scientist, Automated Vehicle Testing",
+   "locations": [
+    "Redmond, Washington, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10621352/applied-scientist-automated-vehicle-testing",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance",
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum.",
+    "years": "- 3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of machine learning/statistical modeling data analysis tools and techniques, and parameters that affect their performance experience - 1+ years of working with or evaluating AI systems experience - Master's degree in Science, Technology, Engineering, or Mathematics (STEM), or experience working in Science, Technology, Engineering, or Mathematics (STEM) - 2+ years of applied scientist experience - 3+ years of data querying languages (e.g. SQL), scripting languages (e.g. Python) or statistical/mathematical software (e.g. R, SAS, Matlab, etc.) experience - Experience applying theoretical models in an applied environment Preferred qualifications: - Experience in Python, Perl, or another scripting language - Knowledge of machine learning concepts and their application to reasoning and problem-solving - Experience in a ML or data scientist role with a large technology company - Experience in defining and creating benchmarks for assessing GenAI model performance - Experience working on multi-team, cross-disciplinary projects - Experience applying quantitative analysis to solve business problems and making data-driven business decisions - Experience effectively communicating complex concepts through written and verbal communication Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best resul…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10620667",
+   "dedupe_key": "amazon com services|applied scientist fauna",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Applied Scientist, Fauna",
+   "locations": [
+    "Bellevue, Washington, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10620667/applied-scientist-fauna",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- PhD, or Master's degree and 3+ years of applied research experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of building models for business application experience - Experience in patents or publications at top-tier peer-reviewed conferences or journals - Experience programming in Java, C++, Python or related language - PhD, or Master's degree and 3+ years of applied research experience - Experience with neural deep learning methods and machine learning - Strong publication record at major Robotics/CV conferences (e.g., RSS, CoRL, ICRA, IROS, NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV Preferred qualifications: - Hand-on experience of deploying Deep Learning models on robots - Experience in developing Vision Language Action (VLA) models and/or Reinforcement learning for robot manipulation Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be dete…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10621452",
+   "dedupe_key": "amazon com services|applied scientist ii amazon customer service",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Applied Scientist II, Amazon Customer Service",
+   "locations": [
+    "Santa Clara, California, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10621452/applied-scientist-ii-amazon-customer-service",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "PhD required",
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "PhD required": "- PhD or equivalent research experience",
+    "years": "- 3+ years of building models for business application experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of building models for business application experience - Experience in patents or publications at top-tier peer-reviewed conferences or journals - Experience programming in Java, C++, Python or related language - Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, high-performance computing - PhD or equivalent research experience Preferred qualifications: - Experience using Unix/Linux - Experience in professional software development - Experience building machine learning models or developing algorithms for business application Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effective…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10620694",
+   "dedupe_key": "amazon com services|applied scientist sponsored products and brands off search",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Applied Scientist, Sponsored Products and Brands Off-Search",
+   "locations": [
+    "New York, New York, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10620694/applied-scientist-sponsored-products-and-brands-off-search",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "4+ years"
+   ],
+   "min_years": 4,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of building models for business application experience - PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience - Experience programming in Java, C++, Python or related language - Experience with Machine Learning and Large Language Model fundamentals, including architecture, training/inference lifecycles, and optimization of model execution, or experience programming with at least one modern language such as Java, C++, or C# including object-oriented design Preferred qualifications: - Hands-on experience in ads ranking, retrieval, recommendation systems, search, or personalization at web scale. - Proven expertise in Generative AI, foundation models, LLMs, and/or fine-tuning and customization for downstream tasks. - Deep understanding of multi-modal modeling, few-shot learning, retrieval-augmented generation (RAG), or reinforcement learning from human feedback (RLHF). - Experience with online experimentation, A/B testing frameworks, and metrics design for advertising or e-commerce. - Demonstrated ability to communicate complex technical topics clearly to both technical and non-technical audiences. - Experience in computational advertising, including familiarity with auction theory, ad economics, and advertiser performance metrics. Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Los Angeles County applicants: Job du…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10620733",
+   "dedupe_key": "amazon com services|software development engineer trust cx ai innovation and policies",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Software Development Engineer, Trust CX AI Innovation and Policies",
+   "locations": [
+    "Bellevue, Washington, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- 3+ years of non-internship professional software development experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 3+ years of Video Games Industry (supporting title Development, Release, or Live Ops) experience - Experience programming with at least one software programming language Preferred qualifications: - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor's degree in computer science or equivalent Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, a…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:andurilindustries:5317808007",
+   "dedupe_key": "anduril industries|radar algorithms engineer",
+   "source": "greenhouse",
+   "board": "andurilindustries",
+   "company": "Anduril Industries",
+   "title": "Radar Algorithms Engineer",
+   "locations": [
+    "Fort Collins, Colorado, United States"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317808007?gh_jid=5317808007",
+   "posted": "17h ago",
+   "posted_at": "2026-12-05T03:26:06+00:00",
+   "posted_date": null,
+   "age_hours": 17.3,
+   "within_24h": true,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "Signal/wireless/audio",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "Eligible to obtain and maintain a U.S. security clearance."
+   },
+   "quals_excerpt": "Required Qualifications Bachelor's degree in computer science, electrical or computer engineering, physics, applied mathematics, or a related technical field, or equivalent practical experience. Demonstrated depth in radar, RF sensing, or related physical-sensor signal processing, and the ability to reason about how an algorithm interacts with neighboring components across the sensing chain (antenna, RF, calibration, timing, detection, tracking). Strong real-time C++ programming, with a track record of implementing complex signal-processing or numerical algorithms to run in real time and measuring their performance. Demonstrated ownership of a capability from algorithmic formulation through bench testing to validation on real-world field data. A track record of autonomous technical leadership: taking a broad objective, forming an execution plan, and driving it to a demonstrated result, including through design reviews and mentoring. Experience validating algorithm correctness with reference comparisons and meaningful tests. Clear written and verbal communication, and willingness to work with hardware in the lab and support field tests and demonstrations. Eligible to obtain and maintain a U.S. security clearance. Preferred Qualifications Preferred items are not screening criteria; no single item is required. Experience implementing or optimizing GPU/CUDA processing, or integrating FPGA-based signal processing with host software. Experience with radar detection and estimation,…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:flatironhealth:8429475",
+   "dedupe_key": "flatiron health|associate research scientist statistical programming contractor",
+   "source": "greenhouse",
+   "board": "flatironhealth",
+   "company": "Flatiron Health",
+   "title": "Associate Research Scientist, Statistical Programming (Contractor)",
+   "locations": [
+    "Durham office",
+    "Contingent Worker - Domestic"
+   ],
+   "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8429475",
+   "posted": "17h ago",
+   "posted_at": "2026-12-05T03:59:14+00:00",
+   "posted_date": null,
+   "age_hours": 16.7,
+   "within_24h": true,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "Research",
+   "verdict": "likely_drop",
+   "reasons": [
+    "PhD required"
+   ],
+   "min_years": 2,
+   "sponsorship_positive": false,
+   "evidence": {
+    "PhD required": "You hold a Doctorate degree (e.g., PhD, ScD, DrPH) in Epidemiology, Biostatistics/Statistics, Data Science, Bioinformatics, Biological Sciences, Public Health, Math, or a closely related field with no industry experience;",
+    "years": "or a Master’s degree and 2 - 3 years of relevant experience or a Bachelor’s degree in one of these fields with 4 - 5 years of relevant experience"
+   },
+   "quals_excerpt": "Who You Are You're a kind, passionate and collaborative problem-solver. In addition, you’re an analytical thinker and excellent communicator with experience or interest in analyzing real-world data (e.g., healthcare claims or electronic health records). You are excited by the prospect of rolling up your sleeves to tackle meaningful problems each and every day. You hold a Doctorate degree (e.g., PhD, ScD, DrPH) in Epidemiology, Biostatistics/Statistics, Data Science, Bioinformatics, Biological Sciences, Public Health, Math, or a closely related field with no industry experience; or a Master’s degree and 2 - 3 years of relevant experience or a Bachelor’s degree in one of these fields with 4 - 5 years of relevant experience You are an excellent programmer in R (including tidyverse) and are comfortable working in Git-based environments (e.g., Github, Gitlab) You have experience with large healthcare-related datasets (e.g., administrative claims, electronic medical records) You have experience interpreting study results and translating them into insights You have strong organizational, time-management, prioritization and decision-making skills necessary to evaluate, plan and implement multiple high-visibility projects in a timely fashion You have the ability to work effectively in a constantly changing, diverse, and matrix environment You are able to quickly learn and apply new information, skills and procedures You are passionate about our mission to improve healthcare through t…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:abaka.ai:b98c5e70-8dc8-4879-8400-08f629b107c5",
+   "dedupe_key": "abaka ai|researcher ai for science",
+   "source": "ashby",
+   "board": "abaka.ai",
+   "company": "Abaka AI",
+   "title": "Researcher, AI for Science",
+   "locations": [
+    "Mountain View HQ",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5",
+   "posted": "19h ago",
+   "posted_at": "2026-12-05T01:56:57+00:00",
+   "posted_date": null,
+   "age_hours": 18.8,
+   "within_24h": true,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "Research",
+   "verdict": "likely_drop",
+   "reasons": [
+    "PhD required"
+   ],
+   "min_years": 2,
+   "sponsorship_positive": false,
+   "evidence": {
+    "PhD required": "- Ph.D. in a scientific field, computer science, AI, or machine learning (new graduates welcome), or 2+ years of applied research or ML engineering experience.",
+    "years": "- Ph.D. in a scientific field, computer science, AI, or machine learning (new graduates welcome), or 2+ years of applied research or ML engineering experience."
+   },
+   "quals_excerpt": "MINIMUM QUALIFICATIONS - Ph.D. in a scientific field, computer science, AI, or machine learning (new graduates welcome), or 2+ years of applied research or ML engineering experience. - Strong foundation in at least one scientific domain (for example mathematics, physics, chemistry, biology, or materials science), with the ability to judge the correctness and difficulty of expert-level content. - Hands-on experience evaluating LLMs on reasoning-heavy tasks, or designing benchmarks or evaluation datasets (internships, thesis work, and open-source projects count). - Proficiency in Python, with experience running model inference and evaluation at scale (for example PyTorch, vLLM, or API-based evaluation). - Strong analytical and statistical skills: you can tell a real model gap from noise and explain why a benchmark measures what it claims. - Clear written communication, including writing precise problem statements, rubrics, and research findings. - Curious, self-driven, and comfortable in a fast-paced startup, with strong ownership and urgency. PREFERRED QUALIFICATIONS - Publications or open-source contributions in AI for science, scientific reasoning, or LLM evaluation (for example Nature, Science, NeurIPS Datasets and Benchmarks, ICLR, ACL). - Experience building expert-written or graduate-level benchmarks with annotation and review programs. - Experience with scientific or domain foundation models (for example protein, molecule, materials, or PDE surrogates) and how they com…",
+   "notes": [
+    "also listed on Simplify"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10620651",
+   "dedupe_key": "amazon com services|software development engineer measurement ad tech and data science mads",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+   "locations": [
+    "Austin, Texas, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10620651/software-development-engineer-measurement-ad-tech-and-data-science-mads",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- 3+ years of non-internship professional software development experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 1+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - 1+ years of Object Oriented Design experience - Experience in machine learning, data mining, information retrieval, statistics or natural language processing, or experience with Machine Learning and Large Language Model fundamentals, including architecture, training/inference lifecycles, and optimization of model execution Preferred qualifications: - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor's degree in computer science or equivalent Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:tsc:JR2991",
+   "dedupe_key": "tsc|junior certification engineer",
+   "source": "workday",
+   "board": "tsc",
+   "company": "TSC",
+   "title": "Junior Certification Engineer",
+   "locations": [
+    "Dahlgren, VA",
+    "United States of America"
+   ],
+   "url": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Dahlgren-VA/Junior-Certification-Engineer_JR2991",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Yesterday'",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "· Ability to obtain and maintain a DoD Secret clearance"
+   },
+   "quals_excerpt": "Required Qualifications: · Ability to obtain and maintain a DoD Secret clearance · U.S. Citizenship required · Highly organized · Detail oriented · Willing to learn · Applicants should be detail oriented, highly organized with the ability to communicate effectively orally and in writing. Preferred Qualifications: · BS STEM Degree or 3-5 Years U.S. Navy surface warfare experience in lieu of Stem Degree · Experience with Combat System, Warfare System or Element certification processes Benefits: Falcata offers a stable work environment, a competitive salary, and a comprehensive benefit package; including, 401k Plan, Shared Ownership Plan, Flexible Work Schedules, Tuition Reimbursement, Co-Sponsored Health Plan, Paid Leave and much more. Applying: Only those candidates invited for an interview will be contacted. Employment at Falcata is contingent upon the successful completion of a comprehensive background check, security investigation, and drug screening. This contractor and subcontractor shall abide by the requirements of 41 CFR 60–1.4(a), 60–300.5(a) and 60–741.5(a). These regulations prohibit discrimination against qualified individuals based on their status as protected veterans or individuals with disabilities, and prohibit discrimination against all individuals based on their race, color, religion, sex, sexual orientation, gender identity, national origin, or for inquiring about, discussing, or disclosing information about compensation. Moreover, these regulations requir…",
+   "notes": [],
+   "also_posted_as": [
+    {
+     "source": "workday",
+     "url": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Dahlgren-VA/Junior-Certification-Engineer_JR2990-2",
+     "locations": [
+      "Dahlgren, VA",
+      "United States of America"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "workday:tplink:R26_0000000190",
+   "dedupe_key": "tp link systems|junior embedded software engineer linux networking",
+   "source": "workday",
+   "board": "tplink",
+   "company": "TP-Link Systems",
+   "title": "Junior Embedded Software Engineer - Linux & Networking",
+   "locations": [
+    "Irvine, California",
+    "United States of America"
+   ],
+   "url": "https://tplink.wd503.myworkdayjobs.com/External/job/Irvine-California/Junior-Embedded-Software-Engineer---Linux---Networking_R26_0000000190",
+   "posted": "2026-12-04 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-04",
+   "age_hours": 39.7,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Yesterday'",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "likely_drop",
+   "reasons": [
+    "no sponsorship"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "no sponsorship": "Please, no third-party agency inquiries, and we are unable to offer visa sponsorships at this time."
+   },
+   "quals_excerpt": "Required Qualifications Bachelor's degree in Computer Science, Computer Engineering, Electrical Engineering, or a related technical field, or equivalent practical experience. Working knowledge of C or C++, including pointers, memory management, data structures, and fundamental algorithms. Familiarity with Linux development, command-line tools, compiling software, and version control (such as Git). Understanding of operating-system fundamentals, including processes, threads, memory, and synchronization concepts. Understanding of fundamental networking concepts and protocols, including TCP/UDP, IPv4/IPv6, DHCP, DNS, NAT, routing, and socket programming. Ability to analyze problems, write testable code, communicate clearly, and collaborate with other engineers. Preferred Qualifications Exposure to embedded Linux, OpenWrt, cross-compilation, build systems, or resource-constrained devices. Familiarity with Linux networking concepts or tools such as netfilter, conntrack, iptables/nftables, routing, or packet capture. Experience with POSIX threads, asynchronous I/O, IPC mechanisms, or socket-based applications. Exposure to Linux kernel configuration, in-tree or out-of-tree kernel modules, or device drivers. Experience with debugging and profiling tools such as GDB, strace, perf, gprof, or similar tools. Familiarity with common networking and application protocols, such as DNS, DHCP, HTTP, TLS, or WebSocket. Experience with Python-based test automation, CI pipelines, or automated so…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:openai:a984559b-a1b7-49d3-9610-8f9b84fac656",
+   "dedupe_key": "openai|applied scientist life sciences",
+   "source": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "title": "Applied Scientist, Life Sciences",
+   "locations": [
+    "San Francisco",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656",
+   "posted": "2.6d ago",
+   "posted_at": "2026-12-03T06:15:43+00:00",
+   "posted_date": null,
+   "age_hours": 62.5,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "You have deep expertise in a life sciences discipline and a record of original research or applied scientific work in academia or industry. - You have strong Python skills and experience building computational analyses or tools for biological or chemical research. - You understand the challenges of noisy, incomplete scientific data and can design analyses that produce reproducible, well-supported conclusions. - You can translate scientific judgment into concrete tasks and measurements, and distinguish established findings from hypotheses that require further validation. - You understand machine learning fundamentals and can collaborate with model researchers to investigate and improve scientific model behavior. - You enjoy tackling ambiguous problems, taking ownership of experiments, and explaining technical findings to colleagues across disciplines. - You have experience applying language models, scientific machine learning, or agentic tools to research workflows. - You have experience building scientific benchmarks, curating research datasets, or contributing to model-training and post-training experiments. Workplace & Location This role is based in our San Francisco office. We offer relocation support to new employees, and we use a hybrid work model: three days in the office per week with optional work from home on Thursdays and Fridays. Our open-plan offices have height-adjustable desks, conference rooms, phone booths, well-stocked kitchens full of snacks and drinks, thr…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:cerebras:7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd",
+   "dedupe_key": "cerebras|security engineer ai native development",
+   "source": "ashby",
+   "board": "cerebras",
+   "company": "Cerebras",
+   "title": "Security Engineer, AI Native Development",
+   "locations": [
+    "Sunnyvale, CA",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-02T23:12:30+00:00",
+   "posted_date": null,
+   "age_hours": 69.5,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "WHAT WE'RE LOOKING FOR REQUIRED QUALIFICATIONS - Strong software engineering skills in Python, TypeScript, or Go. - Hands-on experience building with LLMs: tool calling, structured outputs, agent loops, and agentic development frameworks. - Enough security grounding to judge agent output critically: common vulnerability classes, authentication/authorization and IAM failures, and reading a design for risk. - Contributions to open-source security tooling, AI developer frameworks or security research. - Experience researching or mitigating agentic AI security threats. PREFERRED QUALIFICATIONS - Hands-on application security experience, including secure code review, vulnerability discovery, and threat modeling. - Solid understanding of common application vulnerabilities, including OWASP Top 10, authentication, authorization, injection, and insecure deserialization. - Experience building developer tools, automation frameworks, or CI/CD integrations. - Ability to design and implement production-quality security automation. - Strong understanding of software development workflows, Git, and modern cloud-native applications. - Knowledge of software supply-chain security, dependency analysis, and CI/CD security. WHAT SUCCESS LOOKS LIKE - AI coding agents consistently produce more secure design and code through integrated security guardrails. - Security vulnerabilities are detected and remediated earlier in the development lifecycle. - Developers receive actionable security feedback di…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:axos:JR6053",
+   "dedupe_key": "axos bank|ai automation developer jbata",
+   "source": "workday",
+   "board": "axos",
+   "company": "Axos Bank",
+   "title": "AI Automation Developer - JBATA",
+   "locations": [],
+   "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053",
+   "posted": "2026-12-02 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-02",
+   "age_hours": 87.7,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 3 Days Ago'",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "Qualifications: Bachelor's degree in Information Technology, Computer Science, Business Administration, Mathematics, or a related discipline 1+ year working in an office environment, internships, or related experience preferred Exposure to front-end and back-end development with tools and languages such as: n8n, Retool, Base64.ai, Automation Anywhere, JavaScript, CSS, HTML, and an object-oriented language (e.g., C#/.NET) Understanding of API integrations utilizing Java, JavaScript, SQL, C#, Python, or a similar coding/query language Familiarity with version control (Git / Azure DevOps) Exposure to AI concepts: working with large language models, prompt engineering, intelligent document processing, or basic retrieval/embedding concepts Axos Employee Benefits May Include: Medical, Dental, Vision, and Life Insurance Paid Sick Leave, 3 weeks’ Vacation, and Holidays (about 11 a year) HSA or FSA account and other voluntary benefits 401(k) Retirement Saving Plan with Employer Match Program and 529 Savings Plan Employee Mortgage Loan Program and free access to an Axos Bank Account with Self-Directed Trading About Axos Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We’re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers. Axos Financial…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:eyebot:77547a64-219f-4ed1-8aad-461021514cdc",
+   "dedupe_key": "eyebot|junior vision engineer",
+   "source": "ashby",
+   "board": "eyebot",
+   "company": "Eyebot",
+   "title": "Junior Vision Engineer",
+   "locations": [
+    "Boston",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc",
+   "posted": "29h ago",
+   "posted_at": "2026-12-04T15:20:43+00:00",
+   "posted_date": null,
+   "age_hours": 29.4,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-04T17:11:18+00:00",
+   "new_this_run": false,
+   "track": "Computer vision",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "WHAT WE'RE LOOKING FOR - Bachelor's or Master's degree in computer science, robotics, electrical or mechanical engineering, or a related field. - A few years of engineering experience working with vision systems, or equivalent capstone, research, or school projects. - Hands-on exposure to computer vision or image processing: OpenCV, camera calibration, detection or tracking, or similar. - Working with Python on real projects from school, research, or personal work, such as OpenCV image processing, scripts that control a camera or other hardware, or tools that analyze test data. - Some experience with real cameras and optics, not only datasets: sensors, lenses, lighting, and why an image looks the way it does. - Enough CAD to design a bracket or a fixture and get it printed or cut the same day. - AI-forward by habit: you are familiar with using AI tools to build, debug, learn, and automate, you keep up with what's new, and you can show us how you work, including how you check its output. Tell us about it in your application. - A builder's instinct: you'd rather make a rough version and test it than wait for the perfect plan. - Comfortable in a small, fast-moving startup where processes are still being written and you'll sometimes be the one writing them. GROWTH You'll be the first hire on a vision systems team that is just getting started. Today that team is one engineer; you make it two. That means a lot of direct time with the person who built most of what you'll be working…",
+   "notes": [
+    "also listed on Simplify"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:openai:1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
+   "dedupe_key": "openai|software engineer inference services multicloud",
+   "source": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "title": "Software Engineer, Inference Services - Multicloud",
+   "locations": [
+    "San Francisco",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
+   "posted": "2.8d ago",
+   "posted_at": "2026-12-03T02:41:51+00:00",
+   "posted_date": null,
+   "age_hours": 66.0,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "Edge/inference",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "vironments. You’ll work across the inference stack and partner closely with internal teams and cloud providers to deliver high-performance, highly available model serving. Large-scale infrastructure experience is essential. Direct experience with LLM inference, AWS, or Google Cloud is valuable, but not required. Direct experience with Trainiums and TPUs is also valuable, but not required. IN THIS ROLE, YOU WILL: - Build and improve the infrastructure that serves OpenAI models across multiple cloud environments. - Investigate performance and reliability issues across cluster networking, GPU capacity, load balancing, and inference engines. - Work directly with cloud partners and internal stakeholders to define problems, make technical decisions, and drive solutions to production. - Develop new systems that improve latency, throughput, efficiency, and availability. - Build observability and debugging tools to identify bottlenecks, understand system behavior, and address sources of instability. - Help systems scale reliably as demand grows, balancing immediate operational needs with longer-term engineering improvements. YOU MIGHT THRIVE IN THIS ROLE IF YOU: - Have deep experience designing, building, and debugging distributed systems, including reasoning about correctness, failure modes, and scaling under load. - Can coordinate technical work across teams, vendors, and stakeholders, communicating clearly and keeping complex efforts moving. - Have strong performance engineering s…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:liquid-ai:df917175-f8fd-4c76-97c0-ffb90db57464",
+   "dedupe_key": "liquid ai|member of technical staff post training applied audio",
+   "source": "ashby",
+   "board": "liquid-ai",
+   "company": "Liquid AI",
+   "title": "Member of Technical Staff - Post Training, Applied (Audio)",
+   "locations": [
+    "San Francisco",
+    "Boston",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/liquid-ai/df917175-f8fd-4c76-97c0-ffb90db57464",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-03T17:28:37+00:00",
+   "posted_date": null,
+   "age_hours": 51.3,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Signal/wireless/audio",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "WHAT WE’RE LOOKING FOR We need someone who: - Defines success before training. You ask customers for examples of what should happen, what can go wrong, and which mistakes matter most. You turn those answers into tests both teams can use to make a release decision. - Investigates failures hands-on. When a model takes the wrong action, you listen to the audio, inspect the predicted call and training examples, and design an experiment that can distinguish between likely causes. - Makes tradeoffs clear. You explain what the evidence supports, where uncertainty remains, and what you recommend next. If a quality target conflicts with a device’s latency or memory budget, you help the customer choose a workable path. THE WORK - Lead the technical work on enterprise audio engagements, from scoping the customer’s use case and target hardware through model delivery. - Build evaluations that combine automated checks with human listening. Measure tool selection, argument accuracy, unnecessary calls, task completion, and response latency across speakers and noise conditions. - Build and curate speech and text datasets from real and synthetic dialogue. Cover requests the model should act on, ambiguous requests that need clarification, and cases where it should take no action. - Fine-tune audio models to translate speech into structured tool calls and natural spoken responses. Choose supervised fine-tuning, preference optimization, or reinforcement learning based on the behavior you need to…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:openai:445b8437-ce19-4344-8cd8-fafab39dda80",
+   "dedupe_key": "openai|research engineer research scientist life sciences",
+   "source": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "title": "Research Engineer / Research Scientist, Life Sciences",
+   "locations": [
+    "San Francisco",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80",
+   "posted": "2.6d ago",
+   "posted_at": "2026-12-03T06:18:57+00:00",
+   "posted_date": null,
+   "age_hours": 62.4,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "Research",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "You have strong foundations in machine learning and experience building and evaluating models, with depth in reinforcement learning, language models, or a closely related area. - You write clear, reliable Python and are comfortable implementing experiments in a modern ML framework. - You can turn an ambiguous research question into a concrete hypothesis, a well-designed experiment, and an actionable conclusion. - You can debug complex ML codebases and reason about the interactions between data, training objectives, model behavior, and evaluation. - You take ownership of research ideas through implementation and are excited to learn from scientists whose expertise differs from your own. - You have experience working on scientific machine learning, computational biology, chemistry, or agents that use specialized tools and data. - You have experience with large-scale training, distributed experimentation, reward design, or evaluation of long-horizon agent behavior. About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humani…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:apptronik:6281148004",
+   "dedupe_key": "apptronik|robotics engineer actuation",
+   "source": "greenhouse",
+   "board": "apptronik",
+   "company": "Apptronik",
+   "title": "Robotics Engineer - Actuation",
+   "locations": [
+    "Austin, TX"
+   ],
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6281148004?gh_jid=6281148004",
+   "posted": "24h ago",
+   "posted_at": "2026-12-04T20:22:12+00:00",
+   "posted_date": null,
+   "age_hours": 24.4,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "REQUIREMENTS: Prolonged periods of sitting at a desk and working on a computer Must be able to lift 15 pounds at times Vision to read printed materials and a computer screen Hearing and speech to communicate *This is a direct hire. Please, no outside Agency solicitations. Apptronik provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:flagshippioneeringinc:8956846002",
+   "dedupe_key": "flagship pioneering|associate scientist scientist i molecular biology",
+   "source": "greenhouse",
+   "board": "flagshippioneeringinc",
+   "company": "Flagship Pioneering, Inc.",
+   "title": "Associate Scientist/Scientist I, Molecular Biology",
+   "locations": [
+    "Cambridge, MA USA",
+    "Mirai Bio"
+   ],
+   "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8956846002?gh_jid=8956846002",
+   "posted": "44h ago",
+   "posted_at": "2026-12-04T00:36:38+00:00",
+   "posted_date": null,
+   "age_hours": 44.1,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-04T17:11:18+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "you have some of the experience listed above but not all, please apply anyway. We are dedicated to building diverse and inclusive teams and look forward to learning more about your background and interest in Flagship. Recruitment & Staffing Agencies : Flagship Pioneering and its affiliated Flagship Lab companies (collectively, “FSP”) do not accept unsolicited resumes from any source other than candidates. The submission of unsolicited resumes by recruitment or staffing agencies to FSP or its employees is strictly prohibited unless contacted directly by Flagship Pioneering’s internal Talent Acquisition team. Any resume submitted by an agency in the absence of a signed agreement will automatically become the property of FSP, and FSP will not owe any referral or other fees with respect thereto. #LI-TL1 The salary range for this role is $96,000 - $126,500. Compensation for the role will depend on a number of factors, including a candidate’s qualifications, skills, competencies, and experience. Mirai Bio currently offers healthcare coverage, annual incentive program, retirement benefits and a broad range of other benefits. Compensation and benefits information is based on Mirai Bio's good faith estimate as of the date of publication and may be modified in the future. Privacy Notice for Applicants: When you apply for a role at Flagship Pioneering or one of its portfolio companies, we collect and use personal information you provide (such as your name, contact details, work history…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10618909",
+   "dedupe_key": "amazon data services|applied scientist ii amz1513176",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon Data Services, Inc.",
+   "title": "Applied Scientist II (AMZ1513176)",
+   "locations": [
+    "Seattle, Washington, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10618909/applied-scientist-ii-amz1513176",
+   "posted": "2026-12-02 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-02",
+   "age_hours": 87.7,
+   "within_24h": false,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "stretch",
+   "reasons": [
+    "1 year"
+   ],
+   "min_years": 1,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "Employer will accept a Bachelor's degree or foreign equivalent in Computer Science, Machine Learning, Statistics, or a related field and (5) 5 years of research or work experience in a related occupation as equivalent to the Master's degree and 1 year of research or work experience."
+   },
+   "quals_excerpt": "Basic qualifications: Master's degree or foreign equivalent in Computer Science, Machine Learning, Statistics, or a related field and (1) one year of research or work experience in the job offered, or as a Research Scientist, Research Assistant, Software Engineer, or a related occupation. Employer will accept a Bachelor's degree or foreign equivalent in Computer Science, Machine Learning, Statistics, or a related field and (5) five years of research or work experience in a related occupation as equivalent to the Master's degree and one year of research or work experience. Must have (1) one year of research or work experience in the following skill(s): programming in Java, C++, Python, or equivalent programming language; and conducting the analysis and development of various supervised and unsupervised machine learning models for moderately complex projects in business, science, or engineering. Employer will accept any suitable combination of education, training or experience. Amazon is a total compensation company. Depending on the position offered, equity, sign-on payments, and other forms of compensation may be provided as part of a total compensation package, in addition to a full range of medical, financial, and/or other benefits. For more information, visit: https://www.aboutamazon.com/workplace/employee-benefits.#0000 Preferred qualifications: Please see Job Description and the Minimum requirements above.​ Amazon is an equal opportunity employer and does not discrimina…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:openai:5d258f2f-6031-477d-b49c-aabd9e4ca443",
+   "dedupe_key": "openai|hardware design engineer ai for chip design",
+   "source": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "title": "Hardware Design Engineer, AI for Chip Design",
+   "locations": [
+    "San Francisco",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443",
+   "posted": "43h ago",
+   "posted_at": "2026-12-04T01:46:48+00:00",
+   "posted_date": null,
+   "age_hours": 43.0,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "check",
+   "reasons": [
+    "export control"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "export control": "To comply with U.S. export control laws and regulations, candidates for this role may need to meet certain legal status requirements as provided in those laws and regulations."
+   },
+   "quals_excerpt": "r, performance, and area (PPA). We test these ideas on real designs using the same tools and checks that hardware teams rely on. About the Role We’re hiring a Hardware Design Engineer with hands-on experience in digital ASIC front-end design, SOC integration or architecture. You’ll work with external partners to understand their design constraints and with AI researchers to decide which problems our models should tackle next. Your hardware judgment will shape both the experiment and the decision that follows. If a model finds a smaller implementation of a block, does it still meet timing once integrated? Would you recommend it to the team taking the chip to tape-out? You’ll bring the chip-design expertise and can learn the AI side alongside our researchers. In this role, you will: - Lead technical work with hardware partners, from choosing a block and defining success to reviewing results with the engineers who own the design. - Turn design and architecture problems into experiments with clear baselines and tests that catch incorrect model outputs. - Review model-generated RTL, investigate failures using simulation or formal checks, and assess whether PPA gains hold up in the partner’s design flow. - Identify opportunities beyond RTL optimization, such as helping engineers find bugs or explore alternative microarchitectures. You might thrive in this role if you: - Have taken digital ASIC designs through multiple tape-outs, with direct responsibility for designing or architec…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:62b6b873-068e-44b6-921e-9dd33d5125e1",
+   "dedupe_key": "datavisor|data scientist entry level llms for fraud detection",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "DataVisor",
+   "title": "Data Scientist Entry Level - LLMs for Fraud Detection",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "url": "https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply",
+   "posted": "3.0d ago",
+   "posted_at": "2026-12-02T20:51:45+00:00",
+   "posted_date": null,
+   "age_hours": 71.9,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "GenAI/LLM",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "eightfold:microsoft:1970393556753211",
+   "dedupe_key": "microsoft|member of technical staff responsible ai coreai",
+   "source": "eightfold",
+   "board": "microsoft",
+   "company": "Microsoft",
+   "title": "Member of Technical Staff - Responsible AI (CoreAI)",
+   "locations": [
+    "United States, New York, New York",
+    "United States, Washington, Redmond",
+    "United States, California, Mountain View",
+    "United States, Massachusetts, Boston"
+   ],
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556753211",
+   "posted": "25h ago",
+   "posted_at": "2026-12-04T19:29:50+00:00",
+   "posted_date": null,
+   "age_hours": 25.2,
+   "within_24h": false,
+   "date_basis": "postedTs",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:8bbd5dc8-0979-4d2b-8b70-56118b3207a3",
+   "dedupe_key": "mead hunt|junior automation ai solutions developer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Mead & Hunt",
+   "title": "Junior Automation & AI Solutions Developer",
+   "locations": [
+    "Milwaukee, WI"
+   ],
+   "url": "https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us",
+   "posted": "26h ago",
+   "posted_at": "2026-12-04T18:51:00+00:00",
+   "posted_date": null,
+   "age_hours": 25.9,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:7b6e2944-fc68-4914-b5b5-040f83650899",
+   "dedupe_key": "visionist|applied ai engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Visionist",
+   "title": "Applied AI Engineer",
+   "locations": [
+    "Columbia, MD"
+   ],
+   "url": "https://jobs.jobvite.com/visionist/job/ozWbBfw1?nl=1&nl=1&fr=false",
+   "posted": "45h ago",
+   "posted_at": "2026-12-03T23:47:04+00:00",
+   "posted_date": null,
+   "age_hours": 45.0,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:921178da-4750-4d50-8492-736815e603bf",
+   "dedupe_key": "paypal|machine learning engineer machine learning engineering",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "PayPal",
+   "title": "Machine Learning Engineer - Machine Learning Engineering",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://paypal.eightfold.ai/careers/job/274923791064",
+   "posted": "45h ago",
+   "posted_at": "2026-12-03T23:31:00+00:00",
+   "posted_date": null,
+   "age_hours": 45.2,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:2b426f1f-ae45-415d-a0f0-02dd42c1dc42",
+   "dedupe_key": "paypal|machine learning engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "PayPal",
+   "title": "Machine Learning Engineer",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 68.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:90df4d1e-e693-439a-b982-e7feab918993",
+   "dedupe_key": "nvidia|applied ai engineer new grad hardware infrastructure",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "NVIDIA",
+   "title": "Applied AI Engineer New Grad - Hardware Infrastructure",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 68.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:2c0f820f-97a7-45ec-a07f-bd36b10cb00b",
+   "dedupe_key": "nvidia|ai and quant devtech engineer new grad",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "NVIDIA",
+   "title": "AI and Quant Devtech Engineer New Grad",
+   "locations": [
+    "California",
+    "NYC"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 68.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:216d218c-5382-4100-8109-8dce34044642",
+   "dedupe_key": "capgemini|junior data ai engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Capgemini",
+   "title": "Junior Data & AI Engineer",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-02T23:55:07+00:00",
+   "posted_date": null,
+   "age_hours": 68.8,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:f2b2cde1-b298-41ff-9e65-1d49be171918",
+   "dedupe_key": "monarch quantum|robotics software engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Monarch Quantum",
+   "title": "Robotics Software Engineer",
+   "locations": [
+    "San Diego, CA"
+   ],
+   "url": "https://apply.workable.com/monarch-quantum/j/A4277C493D/apply",
+   "posted": "2.8d ago",
+   "posted_at": "2026-12-03T02:05:36+00:00",
+   "posted_date": null,
+   "age_hours": 66.6,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:0ddd7d15-1004-4311-baad-8f4ee9e53f37",
+   "dedupe_key": "oshkosh|engineer data science",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Oshkosh",
+   "title": "Engineer Data Science",
+   "locations": [
+    "Hagerstown, MD"
+   ],
+   "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 68.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:21f8170a-4827-455a-adc2-63d5abc8f4b1",
+   "dedupe_key": "american bureau of shipping|data scientist",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "American Bureau of Shipping",
+   "title": "Data Scientist",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-02T23:22:40+00:00",
+   "posted_date": null,
+   "age_hours": 69.4,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:bracco:JR100460",
+   "dedupe_key": "bracco|data scientist industrial analytics",
+   "source": "workday",
+   "board": "bracco",
+   "company": "Bracco",
+   "title": "Data Scientist - Industrial Analytics",
+   "locations": [
+    "ITA - Milano - Via Egidio Folli"
+   ],
+   "url": "https://bracco.wd103.myworkdayjobs.com/braccocareers/job/ITA---Milano---Via-Egidio-Folli/Data-Scientist---Industrial-Analytics_JR100460",
+   "posted": "2026-12-02 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-02",
+   "age_hours": 87.7,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 3 Days Ago'",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "location not confirmed as US",
+    "could not fetch full text (HTTP 429 Too Many Requests)"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:1e678e0a-5028-43fe-81fe-6e7dd5546922",
+   "dedupe_key": "visa|software engineer oracle erp junior level",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Visa",
+   "title": "Software Engineer - Oracle ERP - Junior level",
+   "locations": [
+    "Austin, TX"
+   ],
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W",
+   "posted": "42h ago",
+   "posted_at": "2026-12-04T03:02:42+00:00",
+   "posted_date": null,
+   "age_hours": 41.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:0f2e35aa-7623-4bce-a1f9-7cfb67397735",
+   "dedupe_key": "abbvie|associate data engineer 1",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "AbbVie",
+   "title": "Associate Data Engineer 1",
+   "locations": [
+    "Mettawa, IL"
+   ],
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
+   "posted": "42h ago",
+   "posted_at": "2026-12-04T02:58:41+00:00",
+   "posted_date": null,
+   "age_hours": 41.8,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T17:11:18+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:8c1e487e-6864-42e4-bc7e-31354ddd43a4",
+   "dedupe_key": "caci|early career nasa spacecraft flight software development engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "CACI",
+   "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800",
+   "posted": "45h ago",
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 44.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:13b3dca0-cc47-4910-95b4-b967d46c65c3",
+   "dedupe_key": "applied materials|software engineer new grad bs ms degree",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Applied Materials",
+   "title": "Software Engineer New Grad - BS/MS Degree",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1",
+   "posted": "45h ago",
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 44.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:ad9c8ead-a3f6-4eaf-81ab-43f550379e7b",
+   "dedupe_key": "general motors|software engineer av hil platform and services early career",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "General Motors",
+   "title": "Software Engineer AV HIL Platform and Services – Early Career",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
+   "posted": "45h ago",
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 44.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:01d6f284-838b-4e6b-9d48-1049f46ba65b",
+   "dedupe_key": "bcbst|associate data engineer 1",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "BCBST",
+   "title": "Associate Data Engineer 1",
+   "locations": [
+    "Remote in USA"
+   ],
+   "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 68.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:6d58e05f-15b0-4c7b-b1bf-cb7f2662233e",
+   "dedupe_key": "western governors university|associate software engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Western Governors University",
+   "title": "Associate Software Engineer",
+   "locations": [
+    "Salt Lake City, UT"
+   ],
+   "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 68.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": [
+    {
+     "source": "simplify",
+     "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778",
+     "locations": [
+      "Salt Lake City, UT"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "simplify:new-grad:268ed9d8-f151-4032-84d8-a484bce71f78",
+   "dedupe_key": "nvidia|c software engineer new grad chip design tools",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "NVIDIA",
+   "title": "C++ Software Engineer New Grad - Chip Design Tools",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-03T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 68.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:5cf6a2cd-9809-4187-89d7-3fe3471e592d",
+   "dedupe_key": "red arch solutions|junior software engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Red Arch Solutions",
+   "title": "Junior Software Engineer",
+   "locations": [
+    "Annapolis Junction, MD"
+   ],
+   "url": "https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-02T23:42:23+00:00",
+   "posted_date": null,
+   "age_hours": 69.0,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:15343a9f-8596-4e85-8334-745e019dad63",
+   "dedupe_key": "marcus thomas|associate data engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Marcus Thomas",
+   "title": "Associate Data Engineer",
+   "locations": [
+    "Cleveland, OH"
+   ],
+   "url": "https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-02T23:37:21+00:00",
+   "posted_date": null,
+   "age_hours": 69.1,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:openai:77cb72c4-04ad-448e-bc1f-836c314f13e8",
+   "dedupe_key": "openai|quantitative intelligence analyst agentic risks",
+   "source": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "title": "Quantitative Intelligence Analyst, Agentic Risks",
+   "locations": [
+    "San Francisco",
+    "New York City",
+    "Seattle",
+    "Washington, DC",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-03T18:18:19+00:00",
+   "posted_date": null,
+   "age_hours": 50.4,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "GenAI/LLM",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- 3+ years of experience in quantitative intelligence analysis, trust & safety, security analysis or risk-focused analysis"
+   },
+   "quals_excerpt": "Your background: - 3+ years of experience in quantitative intelligence analysis, trust & safety, security analysis or risk-focused analysis - Expertise in AI agents, including delegated authority, tool use, human oversight, misalignment, and principal-agent problems. - Demonstrable experience with data mining, statistical modeling, and supervised learning methods - Comfortable working with Python and SQL - Nice to have: Experience in operationalizing adversarial or strategic risk behaviors, including through red-team exercises, agent-based modeling, or structured scenario analyses About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.op…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:openai:1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
+   "dedupe_key": "openai|risk discovery analyst agentic risks",
+   "source": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "title": "Risk Discovery Analyst, Agentic Risks",
+   "locations": [
+    "San Francisco",
+    "New York City",
+    "Seattle",
+    "Washington, DC",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-03T18:14:04+00:00",
+   "posted_date": null,
+   "age_hours": 50.5,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "GenAI/LLM",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- 3+ years of experience in quantitative intelligence analysis, trust & safety, security analysis or risk-focused analysis."
+   },
+   "quals_excerpt": "Your background: - 3+ years of experience in quantitative intelligence analysis, trust & safety, security analysis or risk-focused analysis. - Subject matter expertise in AI agents, including delegated authority, tool use, human oversight, misalignment, and principal-agent problems. - Experience building and testing methods to find rare failures in agent systems or other complex systems, with evidence of meaningful cases missed by the previous approach. - Demonstrable experience with data mining, statistical modeling, and supervised learning methods - Comfortable working with Python and SQL - Nice to have: Experience with red-teaming, agent-based modeling or scenario analysis. - Nice to have: Experience applying game theory to incentive alignment, human-agent interactions, and strategic behavior among cooperating, competing or adversarial AI agents. About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, nationa…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:twitch:8971851002",
+   "dedupe_key": "twitch|applied scientist ii community",
+   "source": "greenhouse",
+   "board": "twitch",
+   "company": "Twitch",
+   "title": "Applied Scientist II, Community",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8971851002",
+   "posted": "26h ago",
+   "posted_at": "2026-12-04T18:44:00+00:00",
+   "posted_date": null,
+   "age_hours": 26.0,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "PhD required",
+    "5+ years"
+   ],
+   "min_years": 5,
+   "sponsorship_positive": false,
+   "evidence": {
+    "PhD required": "1+ year of applied ML experience (PhD)",
+    "years": "5+ years of hands-on industry experience with applied ML (Bachelor's), OR"
+   },
+   "quals_excerpt": "You Have: A degree in a quantitative field (Computer Science, Mathematics, Statistics, Physics, Engineering, or similar) with: 5+ years of hands-on industry experience with applied ML (Bachelor's), OR 3+ years of applied ML experience (Master's), OR 1+ year of applied ML experience (PhD) Experience with LLM model evaluations Experience owning projects that involve numerous scientists and engineers Experience working with both technical and non-technical partners and stakeholders Expertise with: Python and SQL, modern open source ML libraries (Pytorch, Tensorflow, etc.) Developing software in AWS or similar cloud-computing services Bonus Points PhD with a specialization in Machine Learning Experience with computer vision, LLM inference, content understanding Papers in top ML conferences or journals such as Neurips, Recsys, ICLR, ICML, IEEE journals, etc Familiarity with Twitch, its business, and its community Perks Medical, Dental, Vision & Disability Insurance 401(k) Maternity & Parental Leave Flexible PTO Amazon Employee Discount Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Job ID: TWR9351 The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits inc…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:torcrobotics:8971641002",
+   "dedupe_key": "torc robotics|machine learning engineer ii",
+   "source": "greenhouse",
+   "board": "torcrobotics",
+   "company": "Torc Robotics",
+   "title": "Machine Learning Engineer II",
+   "locations": [
+    "Ann Arbor, MI",
+    "Ann Arbor, Michigan, United States"
+   ],
+   "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8971641002",
+   "posted": "47h ago",
+   "posted_at": "2026-12-03T21:40:12+00:00",
+   "posted_date": null,
+   "age_hours": 47.1,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "4+ years"
+   ],
+   "min_years": 4,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "Minimum Requirements : Bachelor's degree in Computer Science, Software Engineering, or related field and 4 years of relevant experience."
+   },
+   "quals_excerpt": "Minimum Requirements : Bachelor's degree in Computer Science, Software Engineering, or related field and 4 years of relevant experience. Must have experience with each of the following: 3D Gaussian Splatting-based neural reconstruction and rendering for simulation, validation and training data generation using multimodal data (multi-camera + multi-LiDAR); production-grade Python development, with strong modular software engineering skills, design-pattern-driven architecture and owning systems end-toend; cloud-native distributed data/ML pipelines on AWS (S3, Lambda, Sagemaker) with orchestration/automation (e.g., Terraform, Docker); platform/API integration + ML Ops automation CI/CD and monitoring such as GitHub Actions, Datadog, API development for reliable, scalable operations and cross-system integration; automated scenario identification detection/extraction/classification) on large multimodal AV/robotics datasets using ML/clustering/rule-based methods; physics/geometry-driven optimization to refine trajectories, scene consistency, and kinematic accuracy within auto-labeling or neural rendering pipelines. Alternative Requirements : Master's degree in Computer Science, Software Engineering, or related field and 2 years of relevant experience. Must have experience with each of the following: 3D Gaussian Splatting-based neural reconstruction and rendering for simulation, validation and training data generation using multimodal data (multi-camera + multi-LiDAR); production-gr…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:accenturefederalservices:4733724006",
+   "dedupe_key": "accenture federal services|ai developer",
+   "source": "greenhouse",
+   "board": "accenturefederalservices",
+   "company": "Accenture Federal Services",
+   "title": "AI Developer",
+   "locations": [
+    "Washington, DC",
+    "Arlington, Virginia, United States"
+   ],
+   "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4733724006?gh_jid=4733724006",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-03T17:17:42+00:00",
+   "posted_date": null,
+   "age_hours": 51.4,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance",
+    "sponsorship wording"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "US Citizen",
+    "sponsorship wording": "Applicants for employment in the US must have work authorization that does not now or in the future require sponsorship of a visa for employment authorization in the United States."
+   },
+   "quals_excerpt": "What You Need: Hands-on Oracle Fusion Applications configuration Exposure to AI Agent Studio, prebuilt agents or another low-code agent tool Methodical testing and clear written evidence Comfortable teaching while building Bonus Points If You Have: Oracle Fusion Financials functional basics SQL for validation queries Eligibility Requirements: US Citizen As required by local law, Accenture Federal Services provides reasonable ranges of compensation for hired roles based on labor costs in the states of California, Colorado, Connecticut, Hawaii, Illinois, Maine, Maryland, Massachusetts, Minnesota, New Jersey, New York, Ohio, Vermont, Virginia, Washington, and the District of Columbia . The base pay range for this position in these locations is shown below. Compensation for roles at Accenture Federal Services varies depending on a wide array of factors, including but not limited to office location, role, skill set, and level of experience. Accenture Federal Services offers a wide variety of benefits. You can find more information on benefits here. We accept applications on an on-going basis and there is no fixed deadline to apply. The pay range for the states of California, Colorado, Connecticut, Hawaii, Illinois, Maine, Maryland, Massachusetts, Minnesota, New Jersey, New York, Ohio, Vermont, Virginia, Washington, and the District of Columbia is: $81,000 — $162,400 USD What We Believe As a company wholly dedicated to serving the US federal government, we bring together the best …",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:pragmatike:0de6029f-c892-40ba-a4a7-20ab9a5867d5",
+   "dedupe_key": "pragmatike|golang engineer cloud ai infra",
+   "source": "ashby",
+   "board": "pragmatike",
+   "company": "Pragmatike",
+   "title": "Golang Engineer (Cloud/AI Infra)",
+   "locations": [
+    "Ukraine",
+    "Czech Republic",
+    "Latvia",
+    "Spain",
+    "Albania",
+    "Lithuania",
+    "Greece",
+    "Bosnia & Herzegovina",
+    "Croatia",
+    "Estonia",
+    "Serbia",
+    "Poland",
+    "Armenia",
+    "Portugal",
+    "Italy",
+    "France / Paris",
+    "Malta",
+    "Türkiye",
+    "Montenegro",
+    "Romania",
+    "Ukraine"
+   ],
+   "url": "https://jobs.ashbyhq.com/pragmatike/0de6029f-c892-40ba-a4a7-20ab9a5867d5",
+   "posted": "2.4d ago",
+   "posted_at": "2026-12-03T12:09:29+00:00",
+   "posted_date": null,
+   "age_hours": 56.6,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "5+ years"
+   ],
+   "min_years": 5,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- 5–6+ years of experience as a Senior or Lead Backend Engineer."
+   },
+   "quals_excerpt": "Required Qualifications - 5–6+ years of experience as a Senior or Lead Backend Engineer. - MS degree in Computer Science or a closely related technical field. - Strong hands-on expertise in Go and/or Java (Go strongly preferred). - Solid understanding of software design patterns, concurrency, and multi-threaded programming. - Proven production experience with P2P architectures (mandatory). - Strong knowledge of internet protocols and technologies (TCP/IP, HTTP, etc.). - Experience with service-oriented architectures (REST, JSON, API design). - Ability to design secure, well-structured RESTful APIs and understand their client-side implications. - Deep understanding of Agile development principles and collaborative team environments. - Strong communication skills and ability to influence technical direction. Preferred Qualifications - Hands-on experience with Docker and Kubernetes. - Experience in infrastructure engineering and running production systems. - Strong skills in logging, tracing, and observability to diagnose production issues quickly. - Proven track record building large-scale, high-availability, business-critical systems. - Solid experience with multi-cloud deployments (AWS, Azure, GCP). - Direct experience with libp2p, decentralized systems, or related open-source projects/startups. - Familiarity with CI/CD pipelines and modern DevOps practices. Why Join Us Our client is redefining cloud infrastructure through decentralization and advanced automation, offering a…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:crowe:R-52743",
+   "dedupe_key": "crowe|ai platform engineer",
+   "source": "workday",
+   "board": "crowe",
+   "company": "Crowe",
+   "title": "AI Platform Engineer",
+   "locations": [
+    "Chicago IL USA",
+    "Indianapolis IN USA",
+    "United States of America"
+   ],
+   "url": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/AI-Platform-Engineer_R-52743",
+   "posted": "2026-12-03 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-03",
+   "age_hours": 63.7,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 2 Days Ago'",
+   "first_seen": "2026-12-05T10:56:55+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "no sponsorship"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "no sponsorship": "Crowe is not sponsoring for work authorization at this time."
+   },
+   "quals_excerpt": "who you are, care for your well-being, and nurture your career. Everyone has access to opportunities for career growth and leadership. Over our 80-plus-year history, delivering excellent service through innovation has been a core part of our DNA across our audit, tax, advisory, and consulting groups as well as our enabling services functions. That’s why we continually invest in innovation, such as AI-enabled insights and technology-powered solutions, to enhance our services. Join us at Crowe and embark on a career where you can help shape the future of our industry. Job Description: About Crowe AI Everything we do is about making the future of human work more purposeful. We do this by leveraging state-of-the-art machine learning, generative AI, modern architectures, and industry experts to create AI-powered solutions that transform the way we do business. Our world-class AI and ML professionals give Crowe the ability to capture and harness the power of data. A combination of Machine Learning Engineers and AI Platform Engineers create and deploy AI functionality to solve complex problems. As a member of AI Solutions, you are a builder excited to realize an AI idea’s impact at scale, distinguishing Crowe in the market and driving the firm’s technology and innovation strategy. The future is powered by AI, come build it with us. About the Team AI Platform Engineering builds the production backend systems that turn AI research into reliable, scalable products. We write distribute…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "lever:zoox:d6b1e528-9f98-4058-933c-5db49ccccb08",
+   "dedupe_key": "zoox|machine learning engineer planning",
+   "source": "lever",
+   "board": "zoox",
+   "company": "Zoox",
+   "title": "Machine Learning Engineer - Planning",
+   "locations": [
+    "Foster City, CA",
+    "Seattle, WA",
+    "Boston, MA",
+    "United States"
+   ],
+   "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
+   "posted": "2.8d ago",
+   "posted_at": "2026-12-03T00:29:16+00:00",
+   "posted_date": null,
+   "age_hours": 68.2,
+   "within_24h": false,
+   "date_basis": "createdAt",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "Master's degree in Computer Science or a related field and 3+ years of experience"
+   },
+   "quals_excerpt": "backend tooling to test your changes across many different driving situations at the press of a button. Lead on-vehicle drive reviews to generate actionable feedback on driving performance. Use this experience to help the team learn and make improvements. Attend conferences and survey literature to stay informed on the most recent developments in the fields of Robotics and Motion Planning. Write and file patents for novel technologies you develop. Qualifications Master's degree in Computer Science or a related field and 3+ years of experience Fluency in C++ Understanding of configuration spaces and a variety of planning techniques (A*, RRTs, PRMs, etc.) Understanding of ML and RL Demonstrated ability to create real-time motion planning algorithms Bonus Qualifications Experience with autonomous robots Experience with ML or RL applied to robots Familiarity with CUDA There are three major components to compensation for this position: salary, Amazon Restricted Stock Units (RSUs), and Zoox Stock Appreciation Rights. A sign-on bonus may be offered as part of the compensation package. The listed range applies only to the base salary. Compensation will vary based on geographic location and level. Leveling, as well as positioning within a level, is determined by a range of factors, including, but not limited to, a candidate's relevant years of experience, domain knowledge, and interview performance. The salary range listed in this posting is representative of the range of levels Zoox…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:openai:7472e486-0aa6-4f9d-86da-2105a42b2dce",
+   "dedupe_key": "openai|forward deployed engineer fde ai infra sf",
+   "source": "ashby",
+   "board": "openai",
+   "company": "OpenAI",
+   "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
+   "locations": [
+    "San Francisco",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-02T23:26:19+00:00",
+   "posted_date": null,
+   "age_hours": 69.3,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-10-26T21:06:18+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "5+ years",
+    "export control"
+   ],
+   "min_years": 5,
+   "sponsorship_positive": false,
+   "evidence": {
+    "export control": "To comply with U.S. export control laws and regulations, candidates for this role may need to meet certain legal status requirements as provided in those laws and regulations.",
+    "years": "- Bring 5+ years of engineering or technical deployment experience that includes customer-facing work"
+   },
+   "quals_excerpt": "ucing the effort needed for future engagements and helping customer teams operate what has been built. YOU MIGHT THRIVE IN THIS ROLE IF YOU - Bring 5+ years of engineering or technical deployment experience that includes customer-facing work - Have scoped and delivered complex systems in fast-moving or ambiguous environments - Write and review production-grade software, and debug unfamiliar systems across code, integrations and runtime behavior. - Have built or deployed systems powered by LLMs or generative models and understand how model behaviour affects product experience - Simplify complexity and make fast, sound decisions under pressure - Communicate clearly with engineers, product teams, and customer stakeholders - Spot risks early and adjust without slowing down - Model calm and judgment when the stakes are high - Have a strong product sense and have contributed towards productizing efforts - Have hands-on experience with applied machine learning, model evaluation, data quality, experimentation, or model-behavior analysis - Can turn an ambiguous technical problem into a clear evaluation, a credible baseline, and a reproducible experiment - Are comfortable learning unfamiliar technical domains and working closely with researchers, product engineers and customer engineers. Experience in semiconductor development, data-center systems or inference engineering is helpful. To comply with U.S. export control laws and regulations, candidates for this role may need to meet cer…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:cerebras:aa63c764-2bca-479f-92eb-e2e2c942e383",
+   "dedupe_key": "cerebras|applied ai ml scientist",
+   "source": "ashby",
+   "board": "cerebras",
+   "company": "Cerebras",
+   "title": "Applied AI/ML Scientist",
+   "locations": [
+    "Sunnyvale, CA",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/cerebras/aa63c764-2bca-479f-92eb-e2e2c942e383",
+   "posted": "2.9d ago",
+   "posted_at": "2026-12-02T22:49:16+00:00",
+   "posted_date": null,
+   "age_hours": 69.9,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-10-22T21:46:41+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "PhD required"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "PhD required": "- Education: PhD in Computer Science, Machine Learning, or related fields."
+   },
+   "quals_excerpt": "ideal candidate has experience in large model training and/or post-training, a deep understanding of training dynamics and model convergence, and expertise in data curation, combined with strong communication skills. Key Responsibilities - Customer Use Case Discovery & Project Scoping - Collaborate with customer stakeholders to identify the best approaches to their business problem with AI. - Contribute to the technical scoping of engagements, including feasibility analysis, data quality/availability/readiness assessments, and the selection of optimal model architectures. - Define project milestones, success metrics, and rigorous evaluation benchmarks to ensure the solution delivers measurable value to the customer’s business. - Custom SOTA Models and AI Systems Development - Architect and execute end-to-end training recipes for custom models, tailoring model architecture and training recipes to meet customer-specific performance and accuracy requirements. - Design and implement sophisticated adaptation strategies, including continuous pre-training on private datasets, supervised fine-tuning (SFT), and post-training alignment via RLHF or DPO. - Take full ownership of the training pipeline, from high-performance data preprocessing and tokenization to hyperparameter tuning and loss-curve analysis. - Navigate the nuances of model convergence on specialized hardware, performing deep-dive analysis into loss dynamics and gradient stability. - Scale training workloads across Cerebr…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:groundswell:JR101095",
+   "dedupe_key": "groundswell|applied ai engineer",
+   "source": "workday",
+   "board": "groundswell",
+   "company": "Groundswell",
+   "title": "Applied AI Engineer",
+   "locations": [
+    "Remote - Virginia",
+    "Remote - Washington D.C.",
+    "Remote - Wyoming",
+    "Remote - Wisconsin",
+    "Remote - West Virginia",
+    "Remote - Washington",
+    "Remote - Vermont",
+    "Remote - Utah",
+    "Remote - Texas",
+    "Remote - Tennessee",
+    "Remote - South Dakota",
+    "Remote - South Carolina",
+    "Remote - Rhode Island",
+    "Remote - Pennsylvania",
+    "Remote - Oregon",
+    "Remote - Oklahoma",
+    "Remote - Ohio",
+    "Remote - North Dakota",
+    "Remote - North Carolina",
+    "Remote - New York",
+    "Remote - New Mexico",
+    "Remote - New Jersey",
+    "Remote - New Hampshire",
+    "Remote - Nevada",
+    "Remote - Nebraska",
+    "Remote - Montana",
+    "Remote - Missouri",
+    "Remote - Mississippi",
+    "Remote - Minnesota",
+    "Remote - Michigan",
+    "Remote - Massachusetts",
+    "Remote - Maryland",
+    "Remote - Maine",
+    "Remote - Louisiana",
+    "Remote - Kentucky",
+    "Remote - Kansas",
+    "Remote - Iowa",
+    "Remote - Indiana",
+    "Remote - Illinois",
+    "Remote - Idaho",
+    "Remote - Hawaii",
+    "Remote - Georgia",
+    "Remote - Florida",
+    "Remote - Delaware",
+    "Remote - Connecticut",
+    "Remote - Colorado",
+    "Remote - California",
+    "Remote - Arkansas",
+    "Remote - Arizona",
+    "Remote - Alaska",
+    "Remote - Alabama",
+    "United States of America"
+   ],
+   "url": "https://groundswell.wd12.myworkdayjobs.com/groundswell/job/Remote---Virginia/Applied-AI-Engineer_JR101095",
+   "posted": "2026-12-02 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-02",
+   "age_hours": 87.7,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 3 Days Ago'",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": 1,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "U.S. Citizenship required.",
+    "years": "At least 1 year of hands-on experience building applications that integrate large language models, including prompt engineering, retrieval-augmented generation, structured extraction, tool use, and agent patterns."
+   },
+   "quals_excerpt": "Required qualifications 4+ years building and shipping production software. At least 1 year of hands-on experience building applications that integrate large language models, including prompt engineering, retrieval-augmented generation, structured extraction, tool use, and agent patterns. Demonstrated ability to own a capability end to end, from an ambiguous requirement through to something in production that people rely on. Demonstrated experience evaluating AI system quality, including building test sets, defining metrics, and making deployment decisions based on evidence. Strong programming ability in a general-purpose language such as Python, TypeScript, or SQL, applied across the full application rather than the AI layer alone. Proven ability to lead requirements conversations with non-technical stakeholders and translate what you hear into a technical approach. Sound judgment on tradeoffs between accuracy, cost, latency, and complexity, with the ability to explain those tradeoffs to both engineers and executives. Excellent written communication. This role produces client-facing documentation and design rationale. Ability to work independently through ambiguous requirements, define an appropriate technical approach, and drive work through implementation and delivery with minimal direction. Willingness to teach. Developing the capability of others is valued alongside individual delivery. U.S. Citizenship required. Ability to obtain and maintain any federal government bac…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:groundswell:JR101096",
+   "dedupe_key": "groundswell|associate applied ai engineer",
+   "source": "workday",
+   "board": "groundswell",
+   "company": "Groundswell",
+   "title": "Associate Applied AI Engineer",
+   "locations": [
+    "Remote - Virginia",
+    "Remote - Washington D.C.",
+    "Remote - Wyoming",
+    "Remote - Wisconsin",
+    "Remote - West Virginia",
+    "Remote - Washington",
+    "Remote - Vermont",
+    "Remote - Utah",
+    "Remote - Texas",
+    "Remote - Tennessee",
+    "Remote - South Dakota",
+    "Remote - South Carolina",
+    "Remote - Rhode Island",
+    "Remote - Pennsylvania",
+    "Remote - Oregon",
+    "Remote - Oklahoma",
+    "Remote - Ohio",
+    "Remote - North Dakota",
+    "Remote - North Carolina",
+    "Remote - New York",
+    "Remote - New Mexico",
+    "Remote - New Jersey",
+    "Remote - New Hampshire",
+    "Remote - Nevada",
+    "Remote - Nebraska",
+    "Remote - Montana",
+    "Remote - Missouri",
+    "Remote - Mississippi",
+    "Remote - Minnesota",
+    "Remote - Michigan",
+    "Remote - Massachusetts",
+    "Remote - Maryland",
+    "Remote - Maine",
+    "Remote - Louisiana",
+    "Remote - Kentucky",
+    "Remote - Kansas",
+    "Remote - Iowa",
+    "Remote - Indiana",
+    "Remote - Illinois",
+    "Remote - Idaho",
+    "Remote - Hawaii",
+    "Remote - Georgia",
+    "Remote - Florida",
+    "Remote - Delaware",
+    "Remote - Connecticut",
+    "Remote - Colorado",
+    "Remote - California",
+    "Remote - Arkansas",
+    "Remote - Arizona",
+    "Remote - Alaska",
+    "Remote - Alabama",
+    "United States of America"
+   ],
+   "url": "https://groundswell.wd12.myworkdayjobs.com/groundswell/job/Remote---Virginia/Associate-Applied-AI-Engineer_JR101096",
+   "posted": "2026-12-02 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-02",
+   "age_hours": 87.7,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 3 Days Ago'",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": 1,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "U.S. Citizenship required.",
+    "years": "1+ years of professional software development experience."
+   },
+   "quals_excerpt": "Required qualifications Bachelor’s degree in a technical field, or equivalent demonstrated ability. 1+ years of professional software development experience. Hands-on experience building applications that integrate large language models, including prompt engineering, retrieval-augmented generation, structured extraction, and/or tool use. Experience may be gained through professional work, internships, academic research, or significant personal/open-source projects. Experience contributing to applications that integrate AI capabilities with APIs, data handling, and user-facing functionality Familiarity with a general-purpose language such as Python, TypeScript, or SQL, with experience integrating APIs and working with imperfect data. Ability to conduct a requirements conversation with a non-technical stakeholder, identify the underlying need, and return with a proposed approach. Willingness to question a design, including one you have been given, and to make the case for an alternative. Ability to work through ambiguous requirements with guidance, ask thoughtful questions, and drive assigned work to completion. Clear written and verbal communication. This role produces documentation and materials that clients read. Candor about the limits of your knowledge and a willingness to ask rather than assume. U.S. Citizenship required. Ability to obtain and maintain any federal government background investigation, suitability determination, or security clearance required by assigned c…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10619921",
+   "dedupe_key": "amazon com services|applied scientist prime video ads science",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Applied Scientist, Prime Video - Ads Science",
+   "locations": [
+    "Seattle, Washington, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10619921/applied-scientist-prime-video-ads-science",
+   "posted": "2026-12-03 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-03",
+   "age_hours": 63.7,
+   "within_24h": false,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "Computer vision",
+   "verdict": "likely_drop",
+   "reasons": [
+    "4+ years"
+   ],
+   "min_years": 4,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of building models for business application experience - PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience - Experience programming in Java, C++, Python or related language - Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, high-performance computing Preferred qualifications: - Experience using Unix/Linux - Experience in professional software development Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic L…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10619627",
+   "dedupe_key": "annapurna labs u s|ml kernel performance engineer aws neuron annapurna labs",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Annapurna Labs (U.S.) Inc.",
+   "title": "ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs",
+   "locations": [
+    "Cupertino, California, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10619627/ml-kernel-performance-engineer-aws-neuron-annapurna-labs",
+   "posted": "2026-12-03 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-03",
+   "age_hours": 63.7,
+   "within_24h": false,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "Edge/inference",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- 3+ years of non-internship professional software development experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of non-internship professional software development experience - 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - Experience programming with at least one software programming language Preferred qualifications: - 3+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Bachelor's degree in computer science or equivalent Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and saf…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:flagshippioneeringinc:8968702002",
+   "dedupe_key": "flagship pioneering|ai research scientist",
+   "source": "greenhouse",
+   "board": "flagshippioneeringinc",
+   "company": "Flagship Pioneering, Inc.",
+   "title": "AI Research Scientist",
+   "locations": [
+    "Cambridge, MA USA",
+    "Cambridge, Massachusetts, United States"
+   ],
+   "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002?gh_jid=8968702002",
+   "posted": "41h ago",
+   "posted_at": "2026-12-04T03:33:17+00:00",
+   "posted_date": null,
+   "age_hours": 41.2,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-04T17:11:18+00:00",
+   "new_this_run": false,
+   "track": "Research",
+   "verdict": "likely_drop",
+   "reasons": [
+    "PhD required"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "PhD required": "You have a PhD, completed or nearing completion, in physics, engineering, mathematics, computer science, or a related field, or an equivalent research record."
+   },
+   "quals_excerpt": "What we’re looking for Original research. You have developed new ideas or methods through publications, substantial research projects, or other contributions. You can carry an open question through to a meaningful result. Scientific rigor . You design careful experiments, distinguish evidence from assumptions, and revise your thinking when results challenge it. Quantitative depth. You have a strong foundation in mathematical modeling, with experience in areas such as statistical physics, dynamical systems, probability, optimization, or machine learning. Cross-disciplinary insight. You can discover mechanisms in systems with many interacting parts, identify their essential structure, and test whether a useful principle transfers across fields. Hands-on AI research . You write strong Python and have practical experience building with LLMs or agents, or training and evaluating machine learning models. Collaboration and initiative . You work independently through uncertainty, welcome constructive criticism, and explain complex ideas clearly to colleagues from different backgrounds. Research training . You have a PhD, completed or nearing completion, in physics, engineering, mathematics, computer science, or a related field, or an equivalent research record. We particularly welcome applications from recent PhD graduates, postdoctoral researchers, and other early-career scientists. We welcome research backgrounds spanning physics, biology, mathematics, linguistics, engineering, co…",
+   "notes": [
+    "also listed on Simplify"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:scout-ai:3000d62c-3ae4-4136-9da4-21034a56beac",
+   "dedupe_key": "scout ai|research engineer simulation",
+   "source": "ashby",
+   "board": "scout-ai",
+   "company": "Scout AI",
+   "title": "Research Engineer, Simulation",
+   "locations": [
+    "Sunnyvale, CA",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac",
+   "posted": "2.6d ago",
+   "posted_at": "2026-12-03T05:50:24+00:00",
+   "posted_date": null,
+   "age_hours": 62.9,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "Research",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "- Must be a U.S. Person due to required access to U.S. export controlled information or facilities"
+   },
+   "quals_excerpt": "imulators - Work with the Simulation Infrastructure team so new scenes run reliably in training and evaluation at scale Qualifications - PhD (recent graduates welcome) or a few years of industry experience in machine learning with a focus on 3D perception or 3D reconstruction - Hands-on experience with 3D neural reconstruction, Gaussian splats, or other digital twin production approaches - Strong Python skills - Strong problem-solving ability, innate curiosity, and the drive to learn a new field in depth - A scientific mindset driven to test hypotheses, probe underlying assumptions, and validate beliefs with quantitative data - Must be a U.S. Person due to required access to U.S. export controlled information or facilities - Passion about defense of the United States and its allies - May be expected to obtain and hold a U.S. Top Secret security clearance Nice to Have - Experience at an autonomous vehicle, robotics, or mapping company - Experience with physics-based simulation - C++ experience Why Join Scout - Own a hard research problem: faithful off-road, natural-environment digital twins, work few other companies are pursuing - Full ownership of the simulation pipeline, including input on the sensors and data we collect - Work on the world’s most important frontier, ensuring U.S. and allied dominance in the age of intelligent machines - Be a core part of a team building the first defense-specific robotic foundation model - Collaborate with some of the top engineers in auto…",
+   "notes": [
+    "also listed on Simplify"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10620584",
+   "dedupe_key": "amazon com services|robotics software engineer velocity",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Robotics Software Engineer, Velocity",
+   "locations": [
+    "Westborough, Massachusetts, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10620584/robotics-software-engineer-velocity",
+   "posted": "2026-12-03 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-03",
+   "age_hours": 63.7,
+   "within_24h": false,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-04T06:52:10+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "likely_drop",
+   "reasons": [
+    "4+ years"
+   ],
+   "min_years": 4,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- 4+ years of non-internship professional software development experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 4+ years of non-internship professional software development experience - 4+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience - 4+ years of software development engineer or related occupational experience - 4+ years of designing and developing large-scale, multi-tiered, multi-threaded, embedded or distributed software applications, tools, systems, and services using: C#, C++, Java, or Perl experience - Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field - Experience programming with at least one software programming language Preferred qualifications: - 5+ years of full software development life cycle, including coding standards, code reviews, source control management, build processes, testing, and operations experience - Master's degree in computer science or equivalent - Experience with perception, localization, sensor-fusion, computer-vision, or machine-learning for robotics. - Expertise in modern C++ and experience with python. - Experience with Robot Operating System (ROS) or similar robotic frameworks. - Experience with AWS services and technologies Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability …",
+   "notes": [],
+   "also_posted_as": [
+    {
+     "source": "amazon",
+     "url": "https://www.amazon.jobs/en/jobs/10620583/robotics-software-engineer-velocity",
+     "locations": [
+      "Westborough, Massachusetts, USA",
+      "United States"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "amazon:amazon:10619546",
+   "dedupe_key": "amazon com services|applied scientist reinforcement learning agi",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Applied Scientist, Reinforcement Learning, AGI",
+   "locations": [
+    "Sunnyvale, California, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10619546/applied-scientist-reinforcement-learning-agi",
+   "posted": "2026-12-02 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-02",
+   "age_hours": 87.7,
+   "within_24h": false,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "likely_drop",
+   "reasons": [
+    "4+ years"
+   ],
+   "min_years": 4,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of building models for business application experience - PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience - Experience programming in Java, C++, Python or related language - Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, high-performance computing Preferred qualifications: - Experience using Unix/Linux - Experience in professional software development Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:peloton:8414013",
+   "dedupe_key": "peloton|data scientist",
+   "source": "greenhouse",
+   "board": "peloton",
+   "company": "Peloton",
+   "title": "Data Scientist",
+   "locations": [
+    "New York, New York",
+    "New York, New York, United States"
+   ],
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414013",
+   "posted": "26h ago",
+   "posted_at": "2026-12-04T18:37:02+00:00",
+   "posted_date": null,
+   "age_hours": 26.1,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-05T01:06:34+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "likely_drop",
+   "reasons": [
+    "no sponsorship",
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "no sponsorship": "This role is not eligible for visa sponsorship, including H-1B transfers.",
+    "years": "3+ years of analytics experience in a tech, digital product, or e-commerce environment, backed by a Bachelor’s or Master’s degree in a quantitative field (e.g., Statistics, Data Science, Economics, Computer Science)"
+   },
+   "quals_excerpt": "YOU BRING TO PELOTON 3+ years of analytics experience in a tech, digital product, or e-commerce environment, backed by a Bachelor’s or Master’s degree in a quantitative field (e.g., Statistics, Data Science, Economics, Computer Science) Fluency in SQL and Python, paired with hands-on experience in product analytics platforms (Amplitude, Mixpanel, or Google Analytics), BI visualization tools (Hex, Looker, or Tableau), and rigorous statistical A/B testing methodologies A user-first, autonomous collaborator who excels at influencing product direction through data storytelling and actively integrates modern AI tools into analytical workflows Applicants must be currently authorized to work in the United States on a full-time basis. This role is not eligible for visa sponsorship, including H-1B transfers. #LI-KN1 #LI-Hybrid The base salary range represents the low and high end of the anticipated salary range for this position based at our New York City headquarters. The actual base salary offered for this position will depend on numerous factors including, without limitation, experience and business objectives and if the location for the job changes. Our base salary is just one component of Peloton’s competitive total rewards strategy that also includes annual equity awards and an Employee Stock Purchase Plan as well as other region-specific health and welfare benefits. As an organization, one of our top priorities is to maintain the health and wellbeing for our employees and thei…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:peloton:8414015",
+   "dedupe_key": "peloton|marketing data scientist",
+   "source": "greenhouse",
+   "board": "peloton",
+   "company": "Peloton",
+   "title": "Marketing Data Scientist",
+   "locations": [
+    "New York, New York",
+    "New York, New York, United States"
+   ],
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414015",
+   "posted": "3.0d ago",
+   "posted_at": "2026-12-02T20:55:07+00:00",
+   "posted_date": null,
+   "age_hours": 71.8,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-03T07:55:45+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "likely_drop",
+   "reasons": [
+    "no sponsorship"
+   ],
+   "min_years": 2,
+   "sponsorship_positive": false,
+   "evidence": {
+    "no sponsorship": "This role is not eligible for visa sponsorship, including H-1B transfers.",
+    "years": "2–4 years of professional experience in Data Science, Marketing Science, Marketing Analytics, Econometrics, or a related quantitative field"
+   },
+   "quals_excerpt": "ideal candidate brings hands-on experience in marketing measurement or econometric modeling, strong statistical programming skills, and a knack for translating analytical findings into clear business insights. You will work directly with model code, collaborate closely with senior data scientists and engineering partners, and partner with Marketing, Media, and Finance teams to inform budget and strategy decisions. YOUR DAILY IMPACT AT PELOTON Develop, update, and run global Marketing Mix Models measuring incremental marketing impact across channels, products, and markets Work directly with underlying modeling code (custom Bayesian models and established MMM frameworks) to debug, test, and refine model specifications Implement and evaluate adstock/carryover transformations and response curves, accounting for differences between upper-funnel brand media and lower-funnel performance channels Incorporate baseline and control variables—such as seasonality, promotions, pricing, product availability, and macroeconomic factors—to isolate true marketing incrementality Run model diagnostics to evaluate fit, stability, multicollinearity, and confounding, and validate results using holdouts, out-of-sample testing, and experimental benchmarks Contribute to models that measure media’s impact on intermediate outcomes, including brand health metrics and organic/direct traffic Generate channel-level response and saturation curves to quantify diminishing marginal returns, incremental CAC, ROI…",
+   "notes": [],
+   "also_posted_as": []
+  }
+ ],
+ "simplify_stale_after_board_check": []
+}
