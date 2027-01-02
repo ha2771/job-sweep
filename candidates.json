@@ -1,0 +1,1592 @@
+{
+ "generated_at": "2027-01-02T06:51:39+00:00",
+ "generated_at_et": "2027-01-02 01:51 AM ET",
+ "window_hours": 72,
+ "bootstrap_run": false,
+ "verdict_counts": {
+  "looks_ok": 10,
+  "no_text": 20,
+  "likely_drop": 10,
+  "stretch": 2
+ },
+ "sources": {
+  "simplify": {
+   "boards_checked": 1,
+   "boards_ok": 1,
+   "boards_failed": 0,
+   "postings_scanned": 3406,
+   "fresh_in_window": 54,
+   "skipped_by_title": 28,
+   "skipped_non_us": 2,
+   "relevant": 24,
+   "errors": [],
+   "errors_truncated": 0
+  },
+  "greenhouse": {
+   "boards_checked": 201,
+   "boards_ok": 199,
+   "boards_failed": 2,
+   "postings_scanned": 27369,
+   "fresh_in_window": 181,
+   "skipped_by_title": 176,
+   "skipped_non_us": 0,
+   "relevant": 5,
+   "errors": [
+    "hive: HTTP 404 Not Found",
+    "xai: HTTP 404 Not Found"
+   ],
+   "errors_truncated": 0
+  },
+  "ashby": {
+   "boards_checked": 193,
+   "boards_ok": 191,
+   "boards_failed": 2,
+   "postings_scanned": 9074,
+   "fresh_in_window": 89,
+   "skipped_by_title": 80,
+   "skipped_non_us": 3,
+   "relevant": 6,
+   "errors": [
+    "browserbase: HTTP 404 Not Found",
+    "cursor: HTTP 404 Not Found"
+   ],
+   "errors_truncated": 0
+  },
+  "lever": {
+   "boards_checked": 55,
+   "boards_ok": 54,
+   "boards_failed": 1,
+   "postings_scanned": 3833,
+   "fresh_in_window": 14,
+   "skipped_by_title": 14,
+   "skipped_non_us": 0,
+   "relevant": 0,
+   "errors": [
+    "anyscale: HTTP 404 Not Found"
+   ],
+   "errors_truncated": 0
+  },
+  "workday": {
+   "boards_checked": 281,
+   "boards_ok": 78,
+   "boards_failed": 204,
+   "postings_scanned": 2314,
+   "fresh_in_window": 796,
+   "skipped_by_title": 782,
+   "skipped_non_us": 2,
+   "relevant": 12,
+   "errors": [
+    "RTX (globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway): HTTP 429 Too Many Requests",
+    "Schweitzer Engineering Laboratories (selinc.wd1.myworkdayjobs.com/SEL): HTTP 429 Too Many Requests",
+    "AllianceBernstein (abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers): HTTP 429 Too Many Requests",
+    "Omnicom Group (interpublic.wd5.myworkdayjobs.com/omc): HTTP 429 Too Many Requests",
+    "Intel (intel.wd1.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "Axos Bank (axos.wd5.myworkdayjobs.com/Axos): HTTP 429 Too Many Requests",
+    "Silicon Laboratories (silabs.wd1.myworkdayjobs.com/SiliconlabsCareers): HTTP 429 Too Many Requests",
+    "Samsung (sec.wd3.myworkdayjobs.com/Samsung_Careers): HTTP 429 Too Many Requests",
+    "Barclays (barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays): HTTP 429 Too Many Requests",
+    "Procter & Gamble (pg.wd5.myworkdayjobs.com/1000): HTTP 429 Too Many Requests",
+    "Adobe (adobe.wd5.myworkdayjobs.com/external_experienced): HTTP 429 Too Many Requests",
+    "NVIDIA (nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite): HTTP 429 Too Many Requests",
+    "Motorola (motorolasolutions.wd5.myworkdayjobs.com/Careers): HTTP 429 Too Many Requests",
+    "The Aerospace Corporation (aero.wd5.myworkdayjobs.com/external): HTTP 429 Too Many Requests",
+    "Nidec (nidec.wd1.myworkdayjobs.com/nidec): HTTP 429 Too Many Requests",
+    "Morgan Stanley (ms.wd5.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "Applied Materials (amat.wd1.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "GlobalFoundries (globalfoundries.wd1.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "Micron Technology (micron.wd1.myworkdayjobs.com/External): HTTP 429 Too Many Requests",
+    "Newrez (newrez.wd1.myworkdayjobs.com/NRZ): HTTP 429 Too Many Requests",
+    "LexisNexis Risk Solutions (relx.wd3.myworkdayjobs.com/RiskSolutions): HTTP 429 Too Many Requests",
+    "Early Warning (earlywarning.wd5.myworkdayjobs.com/earlywarningcareers): HTTP 429 Too Many Requests",
+    "M&T Bank (mtb.wd5.myworkdayjobs.com/Campus): HTTP 429 Too Many Requests",
+    "Broadridge (broadridge.wd5.myworkdayjobs.com/careers): HTTP 429 Too Many Requests",
+    "MUFG (mufgub.wd3.myworkdayjobs.com/mufg-careers): HTTP 429 Too Many Requests"
+   ],
+   "errors_truncated": 179
+  },
+  "eightfold": {
+   "boards_checked": 2,
+   "boards_ok": 2,
+   "boards_failed": 0,
+   "postings_scanned": 90,
+   "fresh_in_window": 23,
+   "skipped_by_title": 23,
+   "skipped_non_us": 0,
+   "relevant": 0,
+   "errors": [],
+   "errors_truncated": 0
+  },
+  "amazon": {
+   "boards_checked": 7,
+   "boards_ok": 7,
+   "boards_failed": 0,
+   "postings_scanned": 264,
+   "fresh_in_window": 12,
+   "skipped_by_title": 10,
+   "skipped_non_us": 0,
+   "relevant": 2,
+   "errors": [],
+   "errors_truncated": 0
+  }
+ },
+ "jobs": [
+  {
+   "key": "workday:zeissgroup:JR_1056236",
+   "dedupe_key": "zeiss|ai engineer",
+   "source": "workday",
+   "board": "zeissgroup",
+   "company": "Zeiss",
+   "title": "AI Engineer",
+   "locations": [
+    "Aalen",
+    "Germany"
+   ],
+   "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Aalen/AI-Engineer_JR_1056236",
+   "posted": "2027-01-02 (date only)",
+   "posted_at": null,
+   "posted_date": "2027-01-02",
+   "age_hours": 1.9,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Today'",
+   "first_seen": "2026-12-31T23:46:28+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "Your Rolle: Design and build production AI applications, combining backend engineering, application-level system design, LLM integration, tool calling, RAG and agentic workflows Architect, automate and manage Azure cloud workloads using Azure app services, containers, Entra ID, Infrastructure as Code and CI/CD Operate live AI systems end-to-end, including observability, tracing, latency/cost monitoring, resilience and incident troubleshooting Build automated tests and AI evaluations to validate retrieval quality, model outputs and regressions before release Build AI data ingestion, chunking and indexing pipelines and integrate AI capabilities reliably into enterprise APIs Implement security and privacy controls in code and cloud setups, including protection against AI-specific risks Collaborate with business stakeholders, architects, security and data protection teams to turn requirements into maintainable solutions Your Profile: Design and build production AI applications, combining backend engineering, application-level system design, LLM integration, tool calling, RAG and agentic workflows Architect, automate and manage Azure cloud workloads using Azure app services, containers, Entra ID, Infrastructure as Code and CI/CD Operate live AI systems end-to-end, including observability, tracing, latency/cost monitoring, resilience and incident troubleshooting Build automated tests and AI evaluations to validate retrieval quality, model outputs and regressions before release Bui…",
+   "notes": [
+    "location not confirmed as US",
+    "could not fetch full text (HTTP 429 Too Many Requests)"
+   ],
+   "also_posted_as": [
+    {
+     "source": "workday",
+     "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Aalen/AI-Engineer_JR_1056238-1",
+     "locations": [
+      "Aalen",
+      "Germany"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "simplify:new-grad:9fcdcfa8-456c-406a-b2fb-c681aebf6bfd",
+   "dedupe_key": "flexi software|junior full stack software engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Flexi Software",
+   "title": "Junior Full-Stack Software Engineer",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "url": "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer",
+   "posted": "5h ago",
+   "posted_at": "2027-01-02T02:20:11+00:00",
+   "posted_date": null,
+   "age_hours": 4.5,
+   "within_24h": true,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2027-01-02T06:51:39+00:00",
+   "new_this_run": true,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:f3b03198-02a1-45ad-a969-18a559c1d6d5",
+   "dedupe_key": "janson|junior data analyst developer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "JANSON",
+   "title": "Junior Data Analyst/Developer",
+   "locations": [
+    "Fort Cavazos, TX"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768",
+   "posted": "8h ago",
+   "posted_at": "2027-01-01T23:15:16+00:00",
+   "posted_date": null,
+   "age_hours": 7.6,
+   "within_24h": true,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2027-01-01T23:54:34+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:caci:333892",
+   "dedupe_key": "caci|data scientist foundry data analyst",
+   "source": "workday",
+   "board": "caci",
+   "company": "CACI",
+   "title": "Data Scientist (Foundry Data Analyst)",
+   "locations": [
+    "Fort Belvoir, VA, US",
+    "Washington, DC, US",
+    "United States of America"
+   ],
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Fort-Belvoir-VA-US/Data-Scientist_333892",
+   "posted": "2027-01-01 (date only)",
+   "posted_at": null,
+   "posted_date": "2027-01-01",
+   "age_hours": 25.9,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Yesterday'",
+   "first_seen": "2027-01-01T07:20:52+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "· Active Secret clearance with ability to obtain a TS/SCI clearance."
+   },
+   "quals_excerpt": "Qualifications: Required: · Active Secret clearance with ability to obtain a TS/SCI clearance. · Bachelor’s Degree in a STEM field (Computer Science, Mathematics, Data Engineering, etc.) · Minimum of 5-7 years of experience in data science roles, preferably with military or government projects. · Familiarity with Army-specific data tools and platforms. · Excellent communication skills to translate technical concepts into actionable strategies for senior leadership decision-making. Understanding of the Palantir Ontology Manager and knowledge of data architecture and infrastructure required for Army Vantage Desired: · Master’s Degree in a STEM field (Computer Science, Mathematics, Data Engineering, etc.) · Experience working with cross-functional teams and collaborating across disciplines to enhance technical developments. · Understanding of Army security protocols and compliance requirements for handling sensitive data. · Familiarity and experience with DOD IL4, IL5, and IL6 cloud environments and data exchange via CDS · Certifications in Data Science, Cloud Computing, or related fields. This position is contingent on funding and may not be filled immediately. However, this position is representative of positions within CACI that are consistently available. Individuals who apply may also be considered for other positions at CACI. What You Can Expect: A culture of integrity. At CACI, we place character and innovation at the center of everything we do. As a valued team member, …",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": [
+    {
+     "source": "workday",
+     "url": "https://caci.wd1.myworkdayjobs.com/external/job/Fort-Belvoir-VA-US/Data-Scientist--Foundry-Data-Analyst-_336619-1",
+     "locations": [
+      "Fort Belvoir, VA, US",
+      "Washington, DC, US",
+      "United States of America"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "workday:caci:336420",
+   "dedupe_key": "caci|junior cyber security engineer",
+   "source": "workday",
+   "board": "caci",
+   "company": "CACI",
+   "title": "Junior Cyber Security Engineer",
+   "locations": [
+    "Colorado Springs, CO, US",
+    "United States of America"
+   ],
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420",
+   "posted": "2027-01-02 (date only)",
+   "posted_at": null,
+   "posted_date": "2027-01-02",
+   "age_hours": 1.9,
+   "within_24h": true,
+   "date_basis": "Workday 'Posted Today'",
+   "first_seen": "2027-01-01T07:20:52+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance",
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "• Active DoD Secret Security Clearance required or the ability to obtain and maintain one",
+    "years": "• BS Degree in relevant field and 3 years of related experience or equivalent combination of education / experience"
+   },
+   "quals_excerpt": "Qualifications: Required: • BS Degree in relevant field and 3 years of related experience or equivalent combination of education / experience • Active DoD Secret Security Clearance required or the ability to obtain and maintain one • Qualified candidates will have demonstrated the following traits: Technically competent, Solid decision making and critical thinking, Strong customer focus, Self-motivated, Desire to learn, Effective and professional interpersonal skills, Pride in work, Strong team player, Hardworking. • SCN and/or DoD experience preferred. Desired: • DoD 8140 Cyber Defense Analyst or Vulnerability Analyst Basic Qualification or certification (e.g., CEH, Security+, or technical BS from an ABET accredited or CAE designated institution [as defined in DoD 8140]) • SCN and/or DoD experience preferred - What You Can Expect: A culture of integrity. At CACI, we place character and innovation at the center of everything we do. As a valued team member, you’ll be part of a high-performing group dedicated to our customer’s missions and driven by a higher purpose – to ensure the safety of our nation. An environment of trust. CACI values the unique contributions that every employee brings to our company and our customers - every day. You’ll have the autonomy to take the time you need through a unique flexible time off benefit and have access to robust learning resources to make your ambitions a reality. A focus on continuous growth. Together, we will advance our nation's mos…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:tutor-intelligence:f1617cc7-e249-4fef-ab4b-5c13963903a6",
+   "dedupe_key": "tutor intelligence|member of technical staff agentic hardware design",
+   "source": "ashby",
+   "board": "tutor-intelligence",
+   "company": "Tutor Intelligence",
+   "title": "Member of Technical Staff, Agentic Hardware Design",
+   "locations": [
+    "Watertown, MA",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/f1617cc7-e249-4fef-ab4b-5c13963903a6",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-31T03:20:09+00:00",
+   "posted_date": null,
+   "age_hours": 51.5,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-31T17:58:44+00:00",
+   "new_this_run": false,
+   "track": "GenAI/LLM",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "what you need to test on physical hardware. - Experience designing a technical system or engineering process that other people used across projects. You can walk us through what carried over from the first application to the next, which assumptions broke, and how that changed your design. BENEFITS - Fully employer-covered health insurance, so you’re protected without the premium. - A managed 401(k) to help you plan for the future. - Generous time off: unlimited PTO and all federal holidays off for full-time salaried employees, and 16+ days of accrued paid time off plus 1.5x pay on federal holidays for hourly employees. - Regular in-office meals and team social events throughout the year. CLOSING About Our Roles & Titles At Tutor, we believe great engineers and researchers are defined by what they build and the impact they have — not where they sit in an org chart or what title they have. Therefore, everyone in our R&D org holds the title Member of Technical Staff (MoTS). Our job postings use standard titles so you can find us, but if you join Tutor, you'll be a MoTS — with a level that is determined through the interview process. That also means we hire people, not slots. Work at Tutor evolves every quarter, and we set the expectation of flexibility from day one — it's common for people to start on one thing and shift to another based on where the team needs them most. A high technical bar across the board is what makes that flexibility possible: it's what allows people to c…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:liquid-ai:2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e",
+   "dedupe_key": "liquid ai|member of technical staff distributed ml systems algorithms",
+   "source": "ashby",
+   "board": "liquid-ai",
+   "company": "Liquid AI",
+   "title": "Member of Technical Staff - Distributed ML Systems & Algorithms",
+   "locations": [
+    "San Francisco",
+    "Seattle",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/liquid-ai/2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e",
+   "posted": "2.4d ago",
+   "posted_at": "2026-12-30T20:25:59+00:00",
+   "posted_date": null,
+   "age_hours": 58.4,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "WHAT WE'RE LOOKING FOR We need someone who: - Works across the system and the algorithm: When a run diverges, you are as ready to question the loss function as the collective, and you follow the evidence to the cause. - Reasons from first principles: You can explain why something is slow or unstable before you change it. - Owns problems end to end: You take a bottleneck from profiling or hypothesis through to a measured result in a real training run. - Thrives in ambiguity: You make decisions with incomplete information, iterate quickly, and push back with data. DESIRED EXPERIENCE What you'll need: - Depth in at least one of distributed training, LLM inference, or RL/post-training infrastructure, and the appetite to work across the others - Evidence of algorithmic work alongside systems work, such as a training method, quantization technique, optimizer change, or RL improvement you developed and tested - Hands-on experience with training frameworks (PyTorch Distributed/FSDP, DeepSpeed, Megatron-LM) or serving frameworks (vLLM, SGLang), beyond default configuration - Experience diagnosing performance bottlenecks and failures on multi-GPU workloads - Solid understanding of GPUs, interconnects, and numerical precision as they affect training and inference - Strong Python and PyTorch, and comfort changing large codebases Helpful, not required: - Training runs on 100+ GPUs, or mixture-of-experts (MoE) training - Low-precision or quantization-aware training at scale - Building or …",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:tutor-intelligence:c5dbb1e8-9440-4c20-b712-3ebc52f9dff2",
+   "dedupe_key": "tutor intelligence|mechanical engineer robotics early career",
+   "source": "ashby",
+   "board": "tutor-intelligence",
+   "company": "Tutor Intelligence",
+   "title": "Mechanical Engineer, Robotics (Early Career)",
+   "locations": [
+    "Watertown, MA",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/c5dbb1e8-9440-4c20-b712-3ebc52f9dff2",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-31T04:24:28+00:00",
+   "posted_date": null,
+   "age_hours": 50.5,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-31T17:58:44+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "about your background and what you’re looking for. - Hiring manager interview: A deeper conversation with the hiring manager about the role and your experience. - Take-home technical assessment: A technical exercise you complete on your own time. - Technical review: A conversation with a member of the team about your submission. - Onsite: A presentation with the team, 1:1s with key team members, and a tour of our facility. Throughout the process, we’ll aim to keep you updated at each step as quickly as possible. WHY TUTOR? Whether you’re designing robots, closing deals, running deployments, or creating the processes that help us scale, your work doesn’t sit on a shelf. It shows up on real production floors, making physical work safer and more affordable. Our team of 160+ is driven by curiosity and a genuine love of building. Everyone here takes real ownership, learns fast, and holds a high bar while having each other’s backs. If you love hard problems and creating things that didn’t exist before, you’ll fit right in. BENEFITS We take care of our team so they can do their best work. At Tutor, you’ll get: - Fully employer-covered health insurance, so you’re protected without the premium. - A managed 401(k) to help you plan for the future. - Generous time off: unlimited PTO and all federal holidays off for full-time salaried employees, and 16+ days of accrued paid time off plus 1.5x pay on federal holidays for hourly employees. - Regular in-office meals and team social events t…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:tutor-intelligence:a76329b0-b3bb-44bc-a682-84c858478611",
+   "dedupe_key": "tutor intelligence|electrical engineer robotics early career",
+   "source": "ashby",
+   "board": "tutor-intelligence",
+   "company": "Tutor Intelligence",
+   "title": "Electrical Engineer, Robotics (Early Career)",
+   "locations": [
+    "Watertown, MA",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-31T04:24:26+00:00",
+   "posted_date": null,
+   "age_hours": 50.5,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-31T17:58:44+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "about your background and what you’re looking for. - Hiring manager interview: A deeper conversation with the hiring manager about the role and your experience. - Take-home technical assessment: A technical exercise you complete on your own time. - Technical review: A conversation with a member of the team about your submission. - Onsite: A presentation with the team, 1:1s with key team members, and a tour of our facility. Throughout the process, we’ll aim to keep you updated at each step as quickly as possible. WHY TUTOR? Whether you’re designing robots, closing deals, running deployments, or creating the processes that help us scale, your work doesn’t sit on a shelf. It shows up on real production floors, making physical work safer and more affordable. Our team of 160+ is driven by curiosity and a genuine love of building. Everyone here takes real ownership, learns fast, and holds a high bar while having each other’s backs. If you love hard problems and creating things that didn’t exist before, you’ll fit right in. BENEFITS We take care of our team so they can do their best work. At Tutor, you’ll get: - Fully employer-covered health insurance, so you’re protected without the premium. - A managed 401(k) to help you plan for the future. - Generous time off: unlimited PTO and all federal holidays off for full-time salaried employees, and 16+ days of accrued paid time off plus 1.5x pay on federal holidays for hourly employees. - Regular in-office meals and team social events t…",
+   "notes": [
+    "also listed on Simplify"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:tutor-intelligence:3e32234c-7798-4a92-9cea-9dc30cd898c8",
+   "dedupe_key": "tutor intelligence|mechanical engineer robotics",
+   "source": "ashby",
+   "board": "tutor-intelligence",
+   "company": "Tutor Intelligence",
+   "title": "Mechanical Engineer, Robotics",
+   "locations": [
+    "Watertown, MA",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/3e32234c-7798-4a92-9cea-9dc30cd898c8",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-31T03:20:17+00:00",
+   "posted_date": null,
+   "age_hours": 51.5,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-31T17:58:44+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "about your background and what you’re looking for. - Hiring manager interview: A deeper conversation with the hiring manager about the role and your experience. - Take-home technical assessment: A technical exercise you complete on your own time. - Technical review: A conversation with a member of the team about your submission. - Onsite: A presentation with the team, 1:1s with key team members, and a tour of our facility. Throughout the process, we’ll aim to keep you updated at each step as quickly as possible. WHY TUTOR? Whether you’re designing robots, closing deals, running deployments, or creating the processes that help us scale, your work doesn’t sit on a shelf. It shows up on real production floors, making physical work safer and more affordable. Our team of 160+ is driven by curiosity and a genuine love of building. Everyone here takes real ownership, learns fast, and holds a high bar while having each other’s backs. If you love hard problems and creating things that didn’t exist before, you’ll fit right in. BENEFITS We take care of our team so they can do their best work. At Tutor, you’ll get: - Fully employer-covered health insurance, so you’re protected without the premium. - A managed 401(k) to help you plan for the future. - Generous time off: unlimited PTO and all federal holidays off for full-time salaried employees, and 16+ days of accrued paid time off plus 1.5x pay on federal holidays for hourly employees. - Regular in-office meals and team social events t…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "ashby:tutor-intelligence:fb58df4b-e7dd-4cc3-a89d-0dab923009c0",
+   "dedupe_key": "tutor intelligence|electrical engineer robotics",
+   "source": "ashby",
+   "board": "tutor-intelligence",
+   "company": "Tutor Intelligence",
+   "title": "Electrical Engineer, Robotics",
+   "locations": [
+    "Watertown, MA",
+    "United States"
+   ],
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/fb58df4b-e7dd-4cc3-a89d-0dab923009c0",
+   "posted": "2.1d ago",
+   "posted_at": "2026-12-31T03:20:12+00:00",
+   "posted_date": null,
+   "age_hours": 51.5,
+   "within_24h": false,
+   "date_basis": "publishedAt",
+   "first_seen": "2026-12-31T17:58:44+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "about your background and what you’re looking for. - Hiring manager interview: A deeper conversation with the hiring manager about the role and your experience. - Take-home technical assessment: A technical exercise you complete on your own time. - Technical review: A conversation with a member of the team about your submission. - Onsite: A presentation with the team, 1:1s with key team members, and a tour of our facility. Throughout the process, we’ll aim to keep you updated at each step as quickly as possible. WHY TUTOR? Whether you’re designing robots, closing deals, running deployments, or creating the processes that help us scale, your work doesn’t sit on a shelf. It shows up on real production floors, making physical work safer and more affordable. Our team of 160+ is driven by curiosity and a genuine love of building. Everyone here takes real ownership, learns fast, and holds a high bar while having each other’s backs. If you love hard problems and creating things that didn’t exist before, you’ll fit right in. BENEFITS We take care of our team so they can do their best work. At Tutor, you’ll get: - Fully employer-covered health insurance, so you’re protected without the premium. - A managed 401(k) to help you plan for the future. - Generous time off: unlimited PTO and all federal holidays off for full-time salaried employees, and 16+ days of accrued paid time off plus 1.5x pay on federal holidays for hourly employees. - Regular in-office meals and team social events t…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:flagshippioneeringinc:8995834002",
+   "dedupe_key": "flagship pioneering|data scientist contractor",
+   "source": "greenhouse",
+   "board": "flagshippioneeringinc",
+   "company": "Flagship Pioneering, Inc.",
+   "title": "Data Scientist Contractor",
+   "locations": [
+    "Cambridge, MA USA",
+    "FL114"
+   ],
+   "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8995834002?gh_jid=8995834002",
+   "posted": "2.6d ago",
+   "posted_at": "2026-12-30T15:31:42+00:00",
+   "posted_date": null,
+   "age_hours": 63.3,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-30T19:46:15+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "you have some of the experience listed above but not all, please apply anyway. Experience comes in many forms, skills are transferable, and passion goes a long way. We are dedicated to building diverse and inclusive teams and look forward to learning more about your unique background. Recruitment & Staffing Agencies: Flagship Pioneering and its affiliated Flagship Lab companies (collectively, “FSP”) do not accept unsolicited resumes from any source other than candidates. The submission of unsolicited resumes by recruitment or staffing agencies to FSP or its employees is strictly prohibited unless contacted directly by Flagship Pioneering’s internal Talent Acquisition team. Any resume submitted by an agency in the absence of a signed agreement will automatically become the property of FSP, and FSP will not owe any referral or other fees with respect thereto. Privacy Notice for Applicants: When you apply for a role at Flagship Pioneering or one of its portfolio companies, we collect and use personal information you provide (such as your name, contact details, work history, and application materials) to evaluate your application, communicate with you, and comply with legal obligations. Your application data is processed through Greenhouse, our applicant tracking system, and may also be reviewed using AI-assisted screening tools. We do not sell your personal information. California residents have rights under the CCPA/CPRA including to know, delete, and opt out of the sharing of…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:pacelabs:JR263473",
+   "dedupe_key": "pace analytical services|entry level scientist 1",
+   "source": "workday",
+   "board": "pacelabs",
+   "company": "Pace Analytical Services",
+   "title": "Entry Level Scientist 1",
+   "locations": [
+    "East Longmeadow, MA",
+    "United States of America"
+   ],
+   "url": "https://pacelabs.wd108.myworkdayjobs.com/Careers/job/East-Longmeadow-MA/Entry-Level-Scientist-1_JR263473",
+   "posted": "2026-12-31 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-31",
+   "age_hours": 49.9,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 2 Days Ago'",
+   "first_seen": "2026-12-30T19:46:15+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "ours: Monday through Friday, 8:00 AM - 4:30 PM The salary range for this position reflects a variety of factors. Compensation will be determined based on the candidate’s geographic location, relevant experience, education, skills, and alignment with internal equity. Market conditions, budgetary considerations, and organizational compensation guidelines may also influence the final offer. Make an Impact. Build a Career. At Pace®, everything we do is built upon an unwavering commitment to making the world a safer, healthier place. Since 1978, we’ve continued developing innovative practices that drive sustainability and empower our partners with accurate quality data at every critical moment and milestone. That's why we need you -- your curiosity, your talents, and your drive -- to help us advance this important work, and your career. We’re seeking curious, motivated individuals who are passionate about protecting our environment and the communities we serve. If you’re looking to develop your skills, contribute to meaningful scientific work, and build a long-term career in environmental science, Pace® could be the perfect place for you. Find Your Place at Pace® Join us as a Scientist in our PFAS department and put your passion for science to work in our environmental testing laboratory. In this role, you’ll conduct hands-on analysis within our laboratories, helping ensure the integrity and quality of environmental data that impacts communities and ecosystems. What You’ll Do Wor…",
+   "notes": [],
+   "also_posted_as": [
+    {
+     "source": "workday",
+     "url": "https://pacelabs.wd108.myworkdayjobs.com/Careers/job/East-Longmeadow-MA/Entry-Level-Scientist-1_JR263472",
+     "locations": [
+      "East Longmeadow, MA",
+      "United States of America"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "workday:agiliti:JR45226",
+   "dedupe_key": "agiliti|associate software engineer",
+   "source": "workday",
+   "board": "agiliti",
+   "company": "Agiliti",
+   "title": "Associate Software Engineer",
+   "locations": [
+    "Minneapolis - Corporate",
+    "United States of America"
+   ],
+   "url": "https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226",
+   "posted": "2026-12-31 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-31",
+   "age_hours": 49.9,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 2 Days Ago'",
+   "first_seen": "2026-12-31T17:58:44+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "looks_ok",
+   "reasons": [],
+   "min_years": 0,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "Requires a bachelor's degree (or equivalent experience) and 0-2 years of related experience."
+   },
+   "quals_excerpt": "Qualifications: Analyzing Information , General Programming Skills, Software Design, Software Debugging, Software Documentation, Software Testing, Problem Solving, Teamwork, Software Development Fundamentals, Software Development Process, Software Requirements, communication skills, ability to work to another’s design, Software Engineer I (Junior) Designs, modifies, develops, writes and implements software applications. Supports and/or installs software applications and/or operating systems. Participates in the testing process through test review and analysis. Requires a bachelor's degree (or equivalent experience) and 0-2 years of related experience. Has knowledge of commonly-used concepts, practices, and procedures within a particular field or application. Relies on instructions and pre-established guidelines to perform the functions of the job. Works under immediate supervision. Primary job functions do not typically require exercising independent judgment. Typically reports to a senior engineer for work direction. DISCLAIMER This job description in no way states or implies that these are the only duties to be performed by the employee in this position. It is not intended to give all details or a step-by-step account of the way each procedure or task is performed. The incumbent is expected to perform other duties necessary for the effective operation of the department and the company. It is the policy of Agiliti to provide equal employment opportunities to all employees a…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:symbotic:R8807",
+   "dedupe_key": "symbotic|new grad robotics controls engineer",
+   "source": "workday",
+   "board": "symbotic",
+   "company": "Symbotic",
+   "title": "New Grad- Robotics Controls Engineer",
+   "locations": [
+    "USA Wilmington,  MA - HQ",
+    "United States of America"
+   ],
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807",
+   "posted": "2026-12-31 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-31",
+   "age_hours": 49.9,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 2 Days Ago'",
+   "first_seen": "2026-12-21T15:52:44+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "stretch",
+   "reasons": [
+    "1 year"
+   ],
+   "min_years": 1,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "Minimum of 1 year of related experience or equivalent work experience."
+   },
+   "quals_excerpt": "What we need Symbotic is seeking a Robotic Controls Engineer to join our Mobile Robotics Control team. Your job will be to develop embedded control software for our fleet of autonomous mobile robots supporting inventory distribution management. In this hands-on role, you will help bring innovative robotics solutions to our customers and support successful deployments across our growing network of production facilities. We are looking for a creative, collaborative engineer who thrives in an Agile development environment, demonstrates strong technical problem-solving skills, and is passionate about tackling real-world challenges in robotics. What we do The Mobile Robotics Control team develops and maintains the embedded software and control systems that power Symbotic's autonomous mobile robots. Our team focuses on robot navigation, motion control, state estimation, system reliability, and performance optimization to enable efficient and scalable warehouse automation. Working closely with cross-functional engineering teams, we design, develop, test, and deploy advanced robotic control solutions that support Symbotic's growing network of automated facilities. What you'll do Design, develop, and implement control strategies for autonomous mobile robots and other automation equipment, delivering high-quality, robust embedded C++ software. Develop and optimize robotic capabilities in areas such as state estimation, navigation, motion planning, state and action management, communic…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:paypal:R0139931",
+   "dedupe_key": "paypal|data scientist",
+   "source": "workday",
+   "board": "paypal",
+   "company": "PayPal",
+   "title": "Data Scientist",
+   "locations": [
+    "Chicago, Illinois, United States of America",
+    "San Jose, California, United States of America",
+    "United States of America"
+   ],
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139931",
+   "posted": "2026-12-30 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-30",
+   "age_hours": 73.9,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 3 Days Ago'",
+   "first_seen": "2026-12-25T21:24:00+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "stretch",
+   "reasons": [
+    "1 year"
+   ],
+   "min_years": 1,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "1+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience."
+   },
+   "quals_excerpt": "Minimum Qualifications: 1+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications : Preferred Qualifications Bachelor's degree or higher in a quantitative field (Business, Math, Economics, Finance, Statistics, Science, Engineering). Hands-on fraud or risk strategy experience, ideally across consumer, merchant, first-party or third-party fraud. Experience reading or writing rules in a decisioning or rules engine. Jupyter notebooks; Tableau or Power BI for reporting. Familiarity with evaluating model performance (precision, recall, lift) alongside an ML team. Subsidiary: PayPal Travel Percent: 0 PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us . For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:31d5bea8-3e17-4532-882c-fdfe8bdc6018",
+   "dedupe_key": "mitre|associate generative ai engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Associate Generative AI Engineer",
+   "locations": [
+    "McLean, VA",
+    "Bedford, MA"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R117797",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:35+00:00",
+   "posted_date": null,
+   "age_hours": 55.6,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "GenAI/LLM",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:63aeb6b8-ac78-405d-bcee-883c0951cf71",
+   "dedupe_key": "fortinet|early careers applied ai engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Fortinet",
+   "title": "Early Careers: Applied AI Engineer",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+   "posted": "31h ago",
+   "posted_at": "2026-12-31T23:48:20+00:00",
+   "posted_date": null,
+   "age_hours": 31.1,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2027-01-01T07:20:52+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:d01c76b4-234e-46df-b428-6158d345c91d",
+   "dedupe_key": "hmsa|associate ai engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "HMSA",
+   "title": "Associate AI Engineer",
+   "locations": [
+    "Honolulu, HI"
+   ],
+   "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006",
+   "posted": "32h ago",
+   "posted_at": "2026-12-31T23:10:33+00:00",
+   "posted_date": null,
+   "age_hours": 31.7,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T23:46:28+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:90cc9561-ef65-4a4c-84a5-43a7c77327c5",
+   "dedupe_key": "red hawk technologies|entry level ai engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Red Hawk Technologies",
+   "title": "Entry Level AI Engineer",
+   "locations": [
+    "Cincinnati, OH"
+   ],
+   "url": "https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer",
+   "posted": "39h ago",
+   "posted_at": "2026-12-31T16:00:01+00:00",
+   "posted_date": null,
+   "age_hours": 38.9,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T17:58:44+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:da046f58-4304-4048-b4ae-46640efc18df",
+   "dedupe_key": "phenom people|product development engineer 1 ai native",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Phenom People",
+   "title": "Product Development Engineer 1 - AI-Native",
+   "locations": [
+    "Horsham, PA"
+   ],
+   "url": "https://careers.phenom.com/global/en/job/P-104781",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:30:37+00:00",
+   "posted_date": null,
+   "age_hours": 55.4,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:9a14fd93-fd38-4aef-b16a-1ab877ceb461",
+   "dedupe_key": "loop|ai software engineer new grad",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "locations": [
+    "Chicago, IL",
+    "SF",
+    "NYC"
+   ],
+   "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+   "posted": "2.6d ago",
+   "posted_at": "2026-12-30T15:25:46+00:00",
+   "posted_date": null,
+   "age_hours": 63.4,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-30T19:46:15+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": [
+    {
+     "source": "simplify",
+     "url": "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+     "locations": [
+      "SF"
+     ]
+    },
+    {
+     "source": "simplify",
+     "url": "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+     "locations": [
+      "NYC"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "simplify:new-grad:01cedd17-174f-4899-a94b-8f8c77f1867f",
+   "dedupe_key": "avera|data scientist",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Avera",
+   "title": "Data Scientist",
+   "locations": [
+    "Sioux Falls, SD"
+   ],
+   "url": "https://avera.wd5.myworkdayjobs.com/avera-careers/job/Sioux-Falls-SD/Data-Scientist_R-260032151",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-31T00:00:00+00:00",
+   "posted_date": null,
+   "age_hours": 54.9,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T17:58:44+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:bb0716d2-2de2-4bbc-96d7-d626bfcf5d24",
+   "dedupe_key": "mitre|associate data scientist",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Associate Data Scientist",
+   "locations": [
+    "McLean, VA",
+    "Bedford, MA",
+    "Colorado Springs, CO",
+    "Huntsville, AL"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R117471",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:41+00:00",
+   "posted_date": null,
+   "age_hours": 55.5,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": [
+    {
+     "source": "simplify",
+     "url": "https://careers.mitre.org/us/en/job/R118007",
+     "locations": [
+      "Colorado Springs, CO",
+      "McLean, VA",
+      "Huntsville, AL"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "simplify:new-grad:4e648930-915c-4ba3-845f-d0aa7f09d830",
+   "dedupe_key": "ametek|junior applications development engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "AMETEK",
+   "title": "Junior Applications Development Engineer",
+   "locations": [
+    "Wayne, NJ"
+   ],
+   "url": "https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/?ats=successfactors",
+   "posted": "32h ago",
+   "posted_at": "2026-12-31T23:14:30+00:00",
+   "posted_date": null,
+   "age_hours": 31.6,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T23:46:28+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:f9c2d3d6-08af-4f21-ae1f-ce61f74c2d6d",
+   "dedupe_key": "amazon|cloud hardware development engineer early career",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Amazon",
+   "title": "Cloud Hardware Development Engineer – Early Career",
+   "locations": [
+    "Seattle, WA",
+    "Austin, TX",
+    "Cupertino, CA",
+    "Denver, CO"
+   ],
+   "url": "https://amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027",
+   "posted": "35h ago",
+   "posted_at": "2026-12-31T19:41:02+00:00",
+   "posted_date": null,
+   "age_hours": 35.2,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T23:46:28+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:5f48a01d-df5b-40da-9a1c-434f2ec77944",
+   "dedupe_key": "idaho national laboratory|early career researcher radiation hardened resilient instrumentation and control for space nuclear power",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "Idaho National Laboratory",
+   "title": "Early Career Researcher - Radiation-Hardened Resilient Instrumentation and Control for Space Nuclear Power",
+   "locations": [
+    "Idaho Falls, ID"
+   ],
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:37:58+00:00",
+   "posted_date": null,
+   "age_hours": 55.2,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:8a9c420a-dbfe-45f1-80ed-569791ba5bf2",
+   "dedupe_key": "mitre|associate cloud developer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Associate Cloud Developer",
+   "locations": [
+    "McLean, VA"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R117424",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:43+00:00",
+   "posted_date": null,
+   "age_hours": 55.5,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:5dfaeaba-d665-4145-aabf-bc172c63f05a",
+   "dedupe_key": "mitre|associate fib sem engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Associate FIB-SEM Engineer",
+   "locations": [
+    "Albuquerque, NM"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R117799",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:43+00:00",
+   "posted_date": null,
+   "age_hours": 55.5,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:4eeaec9b-6e67-4acc-b88e-75aedf35ad8d",
+   "dedupe_key": "mitre|modeling and simulation engineer associate",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Modeling and Simulation Engineer - Associate",
+   "locations": [
+    "McLean, VA"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R118190",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:40+00:00",
+   "posted_date": null,
+   "age_hours": 55.5,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:20288627-8272-4a06-bd69-5b2e1ef65722",
+   "dedupe_key": "mitre|associate software engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Associate Software Engineer",
+   "locations": [
+    "McLean, VA",
+    "Bedford, MA"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R118031",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:40+00:00",
+   "posted_date": null,
+   "age_hours": 55.5,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:3c66aa22-d595-4ffc-9de6-5da40e272f5c",
+   "dedupe_key": "mitre|associate systems engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Associate Systems Engineer",
+   "locations": [
+    "McLean, VA",
+    "Bedford, MA"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R118084",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:39+00:00",
+   "posted_date": null,
+   "age_hours": 55.6,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:44f23c4b-9353-4710-9f44-d3de8efa8046",
+   "dedupe_key": "mitre|associate embedded software engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Associate Embedded Software Engineer",
+   "locations": [
+    "Bedford, MA"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R117606",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:37+00:00",
+   "posted_date": null,
+   "age_hours": 55.6,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "simplify:new-grad:0de2294c-6eba-407c-9371-88999d9598f0",
+   "dedupe_key": "mitre|associate fpga asic design engineer",
+   "source": "simplify",
+   "board": "new-grad",
+   "company": "MITRE",
+   "title": "Associate FPGA / ASIC Design Engineer",
+   "locations": [
+    "Bedford, MA"
+   ],
+   "url": "https://careers.mitre.org/us/en/job/R117605",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:18:37+00:00",
+   "posted_date": null,
+   "age_hours": 55.6,
+   "within_24h": false,
+   "date_basis": "Simplify date_posted (can be a refresh)",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "no_text",
+   "reasons": [
+    "no description from this source"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {},
+   "quals_excerpt": "",
+   "notes": [
+    "date from Simplify only; confirm on the company site"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10639303",
+   "dedupe_key": "amazon com services|applied scientist contextual understanding fauna",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Applied Scientist - Contextual Understanding, Fauna",
+   "locations": [
+    "New York, New York, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna",
+   "posted": "2026-12-30 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-30",
+   "age_hours": 73.9,
+   "within_24h": false,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-30T19:46:15+00:00",
+   "new_this_run": false,
+   "track": "ML/AI general",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- PhD, or Master's degree and 3+ years of CS, CE, ML or related field experience"
+   },
+   "quals_excerpt": "Basic qualifications: - 3+ years of industry or academic research experience - PhD, or Master's degree and 3+ years of CS, CE, ML or related field experience - Experience in Java, C++, Python, or a related language - Experience in patents or publications at top-tier peer-reviewed conferences or journals - Hands-on experience in real-time 3D scene understanding, 3D object tracking, object-level SLAM, metric-semantic mapping, or vision-language models for 3D scene understanding - Strong foundations in 3D geometry, multi-view vision, and state estimation - Experience with learned object detection, segmentation, or tracking models - Experience working with real sensor data on physical robots or devices Preferred qualifications: - Experience using Unix/Linux - Experience in professional software development - Publication record at major computer vision or robotics conferences (e.g., CVPR, ICCV, ECCV, RSS, ICRA, IROS, CoRL) - Experience with 3D scene graphs or hierarchical spatial representations - Experience choosing 3D representations (e.g., point clouds, voxels, meshes, implicit or Gaussian representations) and spatial data structures (e.g., octrees, voxel hashing, k-d trees) for streaming updates and low-latency spatial queries - Experience with long-term mapping, map maintenance, or change detection in dynamic environments - Experience with real-time object state estimation, or with reconstruction and understanding of articulated and deformable objects - Experience with re-id…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "amazon:amazon:10639720",
+   "dedupe_key": "amazon com services|applied scientist ii robotics autonomous lab ww sustainability",
+   "source": "amazon",
+   "board": "amazon",
+   "company": "Amazon.com Services LLC",
+   "title": "Applied Scientist II— Robotics & Autonomous Lab, WW Sustainability",
+   "locations": [
+    "Seattle, Washington, USA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/en/jobs/10639720/applied-scientist-ii-robotics-autonomous-lab-ww-sustainability",
+   "posted": "2026-12-31 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-31",
+   "age_hours": 49.9,
+   "within_24h": false,
+   "date_basis": "posted_date (date only)",
+   "first_seen": "2026-12-31T09:38:28+00:00",
+   "new_this_run": false,
+   "track": "RL/robotics",
+   "verdict": "likely_drop",
+   "reasons": [
+    "3+ years"
+   ],
+   "min_years": 3,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "- PhD and 1+ years of post-PhD experience (in industry, a national laboratory, or a faculty position), or Master's in Robotics or a related field with 3+ years of applied science or engineering experience"
+   },
+   "quals_excerpt": "Basic qualifications: - Experience with programming languages such as Python, Java, C++ - PhD and 1+ years of post-PhD experience (in industry, a national laboratory, or a faculty position), or Master's in Robotics or a related field with 3+ years of applied science or engineering experience - Experience building robotics or automation software as part of a team and running it reliably on physical hardware, in production or in sustained lab operation - Experience in patents or publications at top-tier peer-reviewed conferences or journals Preferred qualifications: - Experience applying optimization and probabilistic estimation to motion planning, trajectory optimization, control or calibration for robot arms or hands - Experience with contact-rich or dexterous manipulation (including humanoid hands) and force or compliant control - Experience building ROS 2 software stacks for robot manipulation - Experience with human-robot interaction or human-machine interfaces, including teleoperation and learning from demonstration - Experience with laboratory automation or scientific instrument integration - Experience independently leading a research program or building a new technical capability from the ground up, such as at an early-stage company or in a new product, lab or platform Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to de…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:waymo:8472130",
+   "dedupe_key": "waymo|business data scientist 5",
+   "source": "greenhouse",
+   "board": "waymo",
+   "company": "Waymo",
+   "title": "Business Data Scientist 5",
+   "locations": [
+    "PERM - N/A",
+    "San Francisco, California, United States"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8472130",
+   "posted": "2.3d ago",
+   "posted_at": "2026-12-30T23:36:09+00:00",
+   "posted_date": null,
+   "age_hours": 55.3,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-31T01:10:13+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "likely_drop",
+   "reasons": [
+    "6+ years"
+   ],
+   "min_years": 6,
+   "sponsorship_positive": false,
+   "evidence": {
+    "years": "Bachelor’s degree in Statistics, Economics, Mathematics, Computer Science, or a related field and 6 years of progressive, post-baccalaureate, experience in the job offered or in a business data scientist-related occupation."
+   },
+   "quals_excerpt": "You have: Bachelor’s degree in Statistics, Economics, Mathematics, Computer Science, or a related field and 6 years of progressive, post-baccalaureate, experience in the job offered or in a business data scientist-related occupation. Alternatively, will accept a Master’s degree in Statistics, Economics, Mathematics, Computer Science, or a related field and 4 years of experience in the job offered or in a business data scientist-related-related occupation. Position requires 4 years of experience in the following: Using SQL to extract, clean, and transform data in large, complex, nested databases; Python or R for data analysis; Performing detailed statistical modeling; Developing metrics for operations (efficiency, quality, and throughput); and Analyzing and quantifying process optimization opportunities. The expected base salary range for this full-time position across US locations is listed below. Actual starting pay will be based on job-related factors, including exact work location, experience, relevant training and education, and skill level. Your recruiter can share more about the specific salary range for the role location or, if the role can be performed remote, the specific salary range for your preferred location, during the hiring process. Waymo employees are also eligible to participate in Waymo’s discretionary annual bonus program, equity incentive plan, and generous Company benefits program, subject to eligibility requirements. Position reports to the Waymo offic…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:accenturefederalservices:4739159006",
+   "dedupe_key": "accenture federal services|data scientist",
+   "source": "greenhouse",
+   "board": "accenturefederalservices",
+   "company": "Accenture Federal Services",
+   "title": "Data Scientist",
+   "locations": [
+    "Washington, DC",
+    "Washington, District of Columbia, United States"
+   ],
+   "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4739159006?gh_jid=4739159006",
+   "posted": "2.5d ago",
+   "posted_at": "2026-12-30T19:02:55+00:00",
+   "posted_date": null,
+   "age_hours": 59.8,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-30T19:46:15+00:00",
+   "new_this_run": false,
+   "track": "Data science",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance",
+    "sponsorship wording"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "US Citizen",
+    "sponsorship wording": "Applicants for employment in the US must have work authorization that does not now or in the future require sponsorship of a visa for employment authorization in the United States."
+   },
+   "quals_excerpt": "what you need: US Citizen Public Trust eligibility Bachelor's degree in Data Science, Computer Science, Economics, Statistics, Mathematics, Engineering, or a related field. Experience analyzing and interpreting large, complex datasets. Strong proficiency in data analytics, statistical analysis, and predictive modeling. Experience with SAS Analytics or similar advanced analytics platforms. Ability to communicate complex technical findings to both technical and non-technical stakeholders. Strong problem-solving, critical-thinking, and analytical skills. Experience developing data-driven solutions that support business objectives. Preferred experience: Experience working with big data platforms, cloud-based analytics environments, and large-scale data architectures. Familiarity with machine learning techniques and advanced statistical methodologies. Experience developing reusable analytics assets, frameworks, or accelerators. Proven ability to influence business strategy through data-driven insights. Experience in a consulting, client-facing, or cross-functional environment. Demonstrated thought leadership through publications, presentations, or contributions to industry best practices. As required by local law, Accenture Federal Services provides reasonable ranges of compensation for hired roles based on labor costs in the states of California, Colorado, Connecticut, Hawaii, Illinois, Maine, Maryland, Massachusetts, Minnesota, New Jersey, New York, Ohio, Vermont, Virginia, Was…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:castelioncorporation:4573632009",
+   "dedupe_key": "castelion|associate supplier quality engineer",
+   "source": "greenhouse",
+   "board": "castelioncorporation",
+   "company": "Castelion Corporation",
+   "title": "Associate Supplier Quality Engineer",
+   "locations": [
+    "Torrance, CA",
+    "19951 Mariner Ave, Torance, CA 90503"
+   ],
+   "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4573632009",
+   "posted": "30h ago",
+   "posted_at": "2027-01-01T00:41:20+00:00",
+   "posted_date": null,
+   "age_hours": 30.2,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2027-01-01T07:20:52+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "If the position is so designated, your employment in the role may be contingent upon your ability to obtain and maintain the required U.S. Government security clearance or other government authorization, and to satisfy any citizenship or other eligibility requirements imposed by applicable law, reg…"
+   },
+   "quals_excerpt": "Basic Qualifications Bachelor’s degree in mechanical, industrial, manufacturing, materials, or a related engineering discipline, or equivalent practical experience. Early-career experience in quality, manufacturing, inspection, or a related technical area. Relevant internships, co-ops, and hands-on projects count. Ability to read engineering drawings and specifications and compare inspection records against documented requirements. Familiarity with basic measurement, inspection, or root cause analysis concepts. Strong attention to detail and the ability to write clear records, communicate discrepancies, and follow actions through closure. Preferred Skills and Experience Exposure to AS9102 first article inspection, AS9100, ISO 9001, or a comparable quality system. Familiarity with GD&T, common inspection tools, or interpretation of dimensional inspection reports. Experience with nonconformance records, containment, or corrective action methods such as 5 Whys or 8D. Experience using Excel or a quality management system to track issues and identify trends. Experience working with suppliers, receiving inspection, or a production quality team. Castelion offers a generous benefits package. Please refer to the bottom of our Careers page for more details. Other Duties Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities and activi…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "greenhouse:castelioncorporation:4573152009",
+   "dedupe_key": "castelion|associate supplier development engineer",
+   "source": "greenhouse",
+   "board": "castelioncorporation",
+   "company": "Castelion Corporation",
+   "title": "Associate Supplier Development Engineer",
+   "locations": [
+    "Torrance, CA",
+    "19951 Mariner Ave, Torance, CA 90503"
+   ],
+   "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4573152009",
+   "posted": "35h ago",
+   "posted_at": "2026-12-31T19:43:22+00:00",
+   "posted_date": null,
+   "age_hours": 35.1,
+   "within_24h": false,
+   "date_basis": "first_published",
+   "first_seen": "2026-12-31T23:46:28+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "If the position is so designated, your employment in the role may be contingent upon your ability to obtain and maintain the required U.S. Government security clearance or other government authorization, and to satisfy any citizenship or other eligibility requirements imposed by applicable law, reg…"
+   },
+   "quals_excerpt": "Basic Qualifications Bachelor’s degree in mechanical, industrial, manufacturing, materials, or a related engineering discipline, or equivalent practical experience. Early-career experience in manufacturing, supplier development, process engineering, or a related technical area. Relevant internships, co-ops, and hands-on projects count. Ability to read engineering drawings and specifications and explain technical questions clearly. Familiarity with at least one manufacturing process through coursework, shop experience, or work with external manufacturers. Ability to organize technical information, manage competing priorities, and follow through on commitments across teams. Preferred Skills and Experience Exposure to supplier evaluations, manufacturability reviews, process mapping, or production readiness reviews. Hands-on experience with machining, sheet metal fabrication, assembly, or another manufacturing process. Familiarity with GD&T, basic process capability concepts, or structured problem solving. Experience using Excel or a similar tool to track actions, analyze data, or communicate status. Experience working with a supplier, machine shop, contract manufacturer, or cross-functional engineering team Castelion offers a generous benefits package. Please refer to the bottom of our Careers page for more details. Other Duties Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are require…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:tsc:JR2990",
+   "dedupe_key": "tsc|junior certification engineer",
+   "source": "workday",
+   "board": "tsc",
+   "company": "TSC",
+   "title": "Junior Certification Engineer",
+   "locations": [
+    "Dahlgren, VA",
+    "United States of America"
+   ],
+   "url": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Dahlgren-VA/Junior-Certification-Engineer_JR2990-2",
+   "posted": "2026-12-30 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-30",
+   "age_hours": 73.9,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 3 Days Ago'",
+   "first_seen": "2026-12-30T12:02:59+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance"
+   ],
+   "min_years": null,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "Ability to obtain and maintain a DoD Secret clearance"
+   },
+   "quals_excerpt": "Required Qualifications: Ability to obtain and maintain a DoD Secret clearance U.S. Citizenship required Highly organized Detail oriented Willing to learn Applicants should be detail oriented, highly organized with the ability to communicate effectively orally and in writing. Preferred Qualifications: BS STEM Degree or 3-5 Years U.S. Navy surface warfare experience in lieu of Stem Degree Experience with Combat System, Warfare System or Element certification processes Compensation The expected salary range for this position is $82,000 to $123,000 annually. Actual compensation will depend on relevant experience, qualifications, work location, and other job-related factors. Benefits and Equal Opportunity Falcata offers a competitive salary and comprehensive benefits package, including retirement programs, flexible work schedules, tuition reimbursement, paid leave, and other benefits subject to applicable plan terms and company policy. Specific benefit offerings should be reviewed and updated based on the final go-forward benefits and ownership-transition structure approved for the company. Falcata is committed to hiring and retaining a diverse workforce and is an Equal Opportunity / Affirmative Action Employer. Employment decisions are made without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. This contractor and subcontractor shall abide by the re…",
+   "notes": [],
+   "also_posted_as": []
+  },
+  {
+   "key": "workday:united:WHQ00027119",
+   "dedupe_key": "united airlines|associate full stack developer",
+   "source": "workday",
+   "board": "united",
+   "company": "United Airlines",
+   "title": "Associate Full Stack Developer",
+   "locations": [
+    "WHQ - Corporate Support Center Willis Tower",
+    "United States of America"
+   ],
+   "url": "https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Full-Stack-Developer_WHQ00027119",
+   "posted": "2026-12-30 (date only)",
+   "posted_at": null,
+   "posted_date": "2026-12-30",
+   "age_hours": 73.9,
+   "within_24h": false,
+   "date_basis": "Workday 'Posted 3 Days Ago'",
+   "first_seen": "2026-12-29T21:24:26+00:00",
+   "new_this_run": false,
+   "track": "Early-career (general)",
+   "verdict": "likely_drop",
+   "reasons": [
+    "citizenship/clearance",
+    "no sponsorship"
+   ],
+   "min_years": 2,
+   "sponsorship_positive": false,
+   "evidence": {
+    "citizenship/clearance": "For Cybersecurity Digital Risk (CDR), Digital Technology (DT), and Tech-Ops positions , access to our facility, data, or systems (and, therefore, employment) is restricted under the International Traffic in Arms Regulations (ITAR) and/or Export Administration Regulations (EAR) to certain persons, i…",
+    "no sponsorship": "Must be legally authorized to work in the United States for any employer without sponsorship",
+    "years": "2+ years of software development experience with exposure to full-stack technologies"
+   },
+   "quals_excerpt": "Minimum Qualifications): Bachelor's degree; Associate’s Degree with equivalent experience considered Computer Science, Software Engineering, Information Technology, or related technical field 2+ years of software development experience with exposure to full-stack technologies Foundational knowledge of frontend development (HTML, CSS, JavaScript); Knowledge of at least one backend language (Python, Java, Node.js); Basic knowledge of database concepts (SQL queries, data relationships); Awareness of cloud platforms and DevOps concepts Understanding of AI-assisted coding tools; Knowledge of security fundamental principles such as validation inputs, sanitizing outputs and properly managing secrets within the code base is required. Understanding of the types of security scans and the purpose of each Knowledge in resiliency concepts such as real-time user monitoring, health check validations Skills in writing functional code following established patterns; Skills in debugging and testing software; Skills in using development tools and IDEs; Growing skills in AI agent utilization for coding assistance Ability to follow technical guidance and implement specifications; Ability to learn from code reviews and feedback; Ability to communicate technical concepts to team members; Ability to adapt to AI-augmented development practices Must be legally authorized to work in the United States for any employer without sponsorship Successful completion of interview required to meet job qualifica…",
+   "notes": [
+    "location not confirmed as US"
+   ],
+   "also_posted_as": []
+  }
+ ],
+ "simplify_stale_after_board_check": []
+}
